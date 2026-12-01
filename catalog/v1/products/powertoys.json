@@ -12,12 +12,60 @@
  "mirror": false,
  "history": true,
  "status": {
-  "lastChecked": "2026-11-30T15:31:47Z",
-  "lastSuccess": "2026-11-30T15:31:47Z",
+  "lastChecked": "2026-12-01T22:42:20Z",
+  "lastSuccess": "2026-12-01T22:42:20Z",
   "error": null,
   "consecutiveFailures": 0
  },
  "versions": [
+  {
+   "version": "0.102.3290",
+   "date": "2026-12-01",
+   "discovered": "2026-12-01T22:42:20Z",
+   "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip",
+   "sha256": "bf2d1ade7c219e477181b72c24498bb0f4f4f0958cbc7cc3018fefec8d258670",
+   "size": 9137,
+   "fingerprint": "bf2d1ade7c219e477181b72c24498bb0f4f4f0958cbc7cc3018fefec8d258670",
+   "languages": [
+    "en-US"
+   ],
+   "files": [
+    {
+     "name": "PowerToys.admx",
+     "kind": "admx",
+     "lang": null,
+     "sha256": "73f4f5b65b61adf37b8db0b7bbb371ad54b02ca75e5ee92467bee4be443deab4",
+     "size": 49910
+    },
+    {
+     "name": "PowerToys.adml",
+     "kind": "adml",
+     "lang": "en-US",
+     "sha256": "f245dd53329a3537ac87fe899f03323c3559233c9b3417884e9a840fa7219835",
+     "size": 29866
+    }
+   ],
+   "admxCount": 1,
+   "policyCount": 83,
+   "namespaces": [
+    "Microsoft.Policies.PowerToys"
+   ],
+   "namespaceFiles": {
+    "Microsoft.Policies.PowerToys": "PowerToys.admx"
+   },
+   "parseErrors": [],
+   "diff": {
+    "previous": "0.102.3101",
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "details": {
+     "added": [],
+     "removed": [],
+     "changed": []
+    }
+   }
+  },
   {
    "version": "0.102.3101",
    "date": "2026-11-06",
