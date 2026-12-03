@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-01T22:42:33Z",
+ "generated": "2026-12-03T03:53:36Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:41:44Z",
-    "lastSuccess": "2026-12-01T22:41:44Z",
+    "lastChecked": "2026-12-03T03:52:34Z",
+    "lastSuccess": "2026-12-03T03:52:35Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,18 +86,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-01T22:41:44Z",
-    "lastSuccess": "2026-12-01T22:41:44Z",
+    "lastChecked": "2026-12-03T03:52:35Z",
+    "lastSuccess": "2026-12-03T03:52:36Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "1.100.59",
-    "date": "2026-11-24",
-    "discovered": "2026-11-25T14:26:55Z",
-    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.59/policy_templates.zip",
-    "sha256": "2907203cc40de8b94350fadcb3245df4f46dabf7c62088551bfa15de00e7d964",
-    "size": 6510989,
+    "version": "1.100.62",
+    "date": "2026-12-02",
+    "discovered": "2026-12-03T03:52:36Z",
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/policy_templates.zip",
+    "sha256": "8ddb10dfcfa9e1011f421db106493d875b3bbae6a698450f35dc98ac472cb97d",
+    "size": 6510996,
     "languages": [
      "de-DE",
      "en-US",
@@ -123,133 +123,133 @@
       "name": "brave.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "336d3521ffe2e9079e8dac405bc636f3eceafa23014a2ce88d67c6df91cbf026",
+      "sha256": "fff2dc6c72ab027bb1f0100490b179f5a9fe8143d16c98a6f03049136039d54c",
       "size": 973392
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "11dae3f7ab36e555fa4990c72ac02a753d64cd36e83d563fbbb95295f1d83276",
+      "sha256": "88c1ea853ea3ef5f0f635c3d5ce74fa1eaeed85e9f41e865fe416077d8b5bd67",
       "size": 1469730
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "f79f12446d33d90a649f7c86904b3b911278b82786016a4cfb6da4479f4ad530",
+      "sha256": "3ca0c393072d42a8c98c3016659b42a82324f494851c49369592f9928ac6a615",
       "size": 1260328
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "521016a7b8a282eb5236c332c3a0b4cce7351cb60911d328c92c6e857b717627",
+      "sha256": "bde39dcced008dd7af42d3bac4e2e9b8eeccad649a14ab5f1b3a5116c48a7cae",
       "size": 1444728
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "435064bc668a347987aba454720b0824aa7f6cd19a48b909a6b09730b24a32a4",
+      "sha256": "13b7139cc8e6eaf958bb94d41bca4c1531c5d541a3104f894022e9a8b5d62ed5",
       "size": 1443038
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "e4fe488536821a75d89b84d786583cfa3ba1d7fb62d5b00cfdb0f1922214d211",
+      "sha256": "0316a20a633816097bc241785288b83f4befb47146b31bf5bcb0a418b774cea5",
       "size": 1473964
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "9691c9a0d8bf3ca5a7211139eeceb47f433a0df98a92c058b14aa17712884f30",
+      "sha256": "814f10b02b20b1460ed23be4a230c30becd1b84a9eb089db5219142d7092b6c2",
       "size": 1364168
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "159b4d5e1ce02196d0886271da2eeb213ccffc255912460bef2edefa677ac6ac",
+      "sha256": "a08bd1ccce7d1fb4dc54a761f3eec1d045575656b05763d09e2d1f1b97d8df05",
       "size": 1457690
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "430d277433c5cec174b1281ae87ab78c3d3f97685d200b5e1e841d677aaa5a06",
-      "size": 942776
+      "sha256": "ae49483327f243d01f73363f70b60cc360d81752b1cb61227e3fd15fba608f5a",
+      "size": 942774
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "5fc8dbda47eb988f0582fe2225f6bdf94fed65e5fce72ba581f7d45c8de9bcd1",
+      "sha256": "4e94bdffa0e8138e4993323b6122fe9277a1f7934c2418ecef1fc3ca8cb882da",
       "size": 923872
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "1f2c4739a1c9a41ecfb26553a6759dbad9688782bb20f0bf883f53df551f731b",
+      "sha256": "88342c35703521ba686b127fa86f652c27289e692a7b2c09d143c31de7855eeb",
       "size": 1400714
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "878681d08a1074a77f9b6f5fe5151dec4241b884de22d38dddf8e8420e3da345",
+      "sha256": "d09a0145127c5ffade5c72e9ecf5bf612846b31a466f34128df3cb8fd2c9a519",
       "size": 1391174
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "456987b30aa282e361daf0e2f00c0ff681b32863a2232ae538f181861c4e6bf2",
+      "sha256": "c5feeeb946647d5ef24b10d6780553e129b0db95f7a5eee5d21b88ad10e4e0b1",
       "size": 1362220
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "a8eee2d4461d408bdb13abc9aeb699ec9243f3f02af2bb05875b5489da401335",
+      "sha256": "4a68f1e5d030079417999a15e51e3d82c14674a83fabc9228b6a5686a262e42d",
       "size": 1232986
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "fdad9a21769b95d09d350c2447f9aa7fc6f855715a299bf69fa731baa37835ae",
+      "sha256": "f64d97cbe39cd1974128e7e40717d04923d0d20f741bf2831f364c10f18e9c00",
       "size": 1399960
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "6dfc5e9bc9489d887b6c4bf8f1537c6079d2abee195bdd4fc3c8296a12841816",
+      "sha256": "334754c62c7d1677255f0703c1607f7443aefdec6af906ca3d0199575d60ff22",
       "size": 1378138
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "4e13cf5bf49febdff790c9261ac38c8f97899a078c9eb99ac5863f1cdc0d536c",
+      "sha256": "c8a67bfa62dcd866c538e58740816775ba0721333b3382feee7ca6375d41f35e",
       "size": 1387722
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "9a5abbdd1b4659d36ee4585f47e24bb87b7660cab19cb0ad14aea6a850f8342d",
+      "sha256": "ec9a3c11a0f7a8ea96957487bebec3e4d9bcd7c388f163acc0dd05efa065a536",
       "size": 799368
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "2370d19d9332ba3c2cb37f92687c26c4499e73ede90f2f2d5c4803e58ec58312",
+      "sha256": "697163cd7802fcf437f36c9f37122a2ca67870ee6f67bbd8239b2e01ab17b60c",
       "size": 799394
      }
     ],
@@ -263,7 +263,7 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "1.100.58",
+     "previous": "1.100.59",
      "added": 0,
      "removed": 0,
      "changed": 0,
@@ -290,8 +290,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:41:45Z",
-    "lastSuccess": "2026-12-01T22:41:46Z",
+    "lastChecked": "2026-12-03T03:52:36Z",
+    "lastSuccess": "2026-12-03T03:52:37Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-01T22:41:46Z",
-    "lastSuccess": "2026-12-01T22:41:47Z",
+    "lastChecked": "2026-12-03T03:52:38Z",
+    "lastSuccess": "2026-12-03T03:52:39Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1194,8 +1194,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-01T22:42:08Z",
-    "lastSuccess": "2026-12-01T22:42:08Z",
+    "lastChecked": "2026-12-03T03:53:14Z",
+    "lastSuccess": "2026-12-03T03:53:14Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1335,8 +1335,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:42:09Z",
-    "lastSuccess": "2026-12-01T22:42:09Z",
+    "lastChecked": "2026-12-03T03:53:14Z",
+    "lastSuccess": "2026-12-03T03:53:15Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1403,8 +1403,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:42:09Z",
-    "lastSuccess": "2026-12-01T22:42:09Z",
+    "lastChecked": "2026-12-03T03:53:15Z",
+    "lastSuccess": "2026-12-03T03:53:15Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1488,8 +1488,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:42:09Z",
-    "lastSuccess": "2026-12-01T22:42:20Z",
+    "lastChecked": "2026-12-03T03:53:15Z",
+    "lastSuccess": "2026-12-03T03:53:23Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1732,8 +1732,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-01T22:42:20Z",
-    "lastSuccess": "2026-12-01T22:42:20Z",
+    "lastChecked": "2026-12-03T03:53:23Z",
+    "lastSuccess": "2026-12-03T03:53:23Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1802,8 +1802,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:42:22Z",
-    "lastSuccess": "2026-12-01T22:42:22Z",
+    "lastChecked": "2026-12-03T03:53:24Z",
+    "lastSuccess": "2026-12-03T03:53:25Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1870,8 +1870,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-01T22:42:22Z",
-    "lastSuccess": "2026-12-01T22:42:32Z",
+    "lastChecked": "2026-12-03T03:53:25Z",
+    "lastSuccess": "2026-12-03T03:53:35Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40033,8 +40033,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-01T22:42:32Z",
-    "lastSuccess": "2026-12-01T22:42:32Z",
+    "lastChecked": "2026-12-03T03:53:35Z",
+    "lastSuccess": "2026-12-03T03:53:35Z",
     "error": null,
     "consecutiveFailures": 0
    },
