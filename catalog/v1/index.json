@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-06T13:34:16Z",
+ "generated": "2026-12-07T15:29:19Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:33:33Z",
-    "lastSuccess": "2026-12-06T13:33:33Z",
+    "lastChecked": "2026-12-07T15:28:23Z",
+    "lastSuccess": "2026-12-07T15:28:23Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-06T13:33:33Z",
-    "lastSuccess": "2026-12-06T13:33:33Z",
+    "lastChecked": "2026-12-07T15:28:23Z",
+    "lastSuccess": "2026-12-07T15:28:23Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -290,8 +290,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:33:34Z",
-    "lastSuccess": "2026-12-06T13:33:34Z",
+    "lastChecked": "2026-12-07T15:28:24Z",
+    "lastSuccess": "2026-12-07T15:28:24Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-06T13:33:34Z",
-    "lastSuccess": "2026-12-06T13:33:34Z",
+    "lastChecked": "2026-12-07T15:28:24Z",
+    "lastSuccess": "2026-12-07T15:28:24Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1194,8 +1194,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-06T13:33:51Z",
-    "lastSuccess": "2026-12-06T13:33:52Z",
+    "lastChecked": "2026-12-07T15:28:57Z",
+    "lastSuccess": "2026-12-07T15:28:57Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1335,8 +1335,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:33:53Z",
-    "lastSuccess": "2026-12-06T13:33:53Z",
+    "lastChecked": "2026-12-07T15:28:58Z",
+    "lastSuccess": "2026-12-07T15:28:58Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1403,8 +1403,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:33:53Z",
-    "lastSuccess": "2026-12-06T13:33:53Z",
+    "lastChecked": "2026-12-07T15:28:58Z",
+    "lastSuccess": "2026-12-07T15:28:58Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1488,8 +1488,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:33:53Z",
-    "lastSuccess": "2026-12-06T13:34:03Z",
+    "lastChecked": "2026-12-07T15:28:58Z",
+    "lastSuccess": "2026-12-07T15:29:07Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1732,8 +1732,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-06T13:34:03Z",
-    "lastSuccess": "2026-12-06T13:34:03Z",
+    "lastChecked": "2026-12-07T15:29:07Z",
+    "lastSuccess": "2026-12-07T15:29:07Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1802,8 +1802,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:34:04Z",
-    "lastSuccess": "2026-12-06T13:34:04Z",
+    "lastChecked": "2026-12-07T15:29:08Z",
+    "lastSuccess": "2026-12-07T15:29:09Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1870,8 +1870,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-06T13:34:04Z",
-    "lastSuccess": "2026-12-06T13:34:15Z",
+    "lastChecked": "2026-12-07T15:29:09Z",
+    "lastSuccess": "2026-12-07T15:29:18Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40033,8 +40033,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-06T13:34:15Z",
-    "lastSuccess": "2026-12-06T13:34:15Z",
+    "lastChecked": "2026-12-07T15:29:18Z",
+    "lastSuccess": "2026-12-07T15:29:18Z",
     "error": null,
     "consecutiveFailures": 0
    },
