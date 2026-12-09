@@ -12,12 +12,124 @@
  "mirror": false,
  "history": true,
  "status": {
-  "lastChecked": "2026-12-08T15:32:31Z",
-  "lastSuccess": "2026-12-08T15:32:31Z",
+  "lastChecked": "2026-12-09T17:58:22Z",
+  "lastSuccess": "2026-12-09T17:58:22Z",
   "error": null,
   "consecutiveFailures": 0
  },
  "versions": [
+  {
+   "version": "8.5",
+   "date": "2026-12-09",
+   "discovered": "2026-12-09T17:58:22Z",
+   "url": "https://github.com/mozilla/policy-templates/releases/download/v8.5/policy_templates_v8.5.zip",
+   "sha256": "48372916442043b52cfe5a366b99230a464430c9893243d9d57849b77315b379",
+   "size": 189039,
+   "fingerprint": "48372916442043b52cfe5a366b99230a464430c9893243d9d57849b77315b379",
+   "languages": [
+    "de-DE",
+    "en-US",
+    "fr-FR",
+    "ru-RU"
+   ],
+   "files": [
+    {
+     "name": "firefox.admx",
+     "kind": "admx",
+     "lang": null,
+     "sha256": "25bf64bb32ce7383b40a9399ee9c74cb72bc58668d2a2d310bfed72bde883f60",
+     "size": 272560
+    },
+    {
+     "name": "mozilla.admx",
+     "kind": "admx",
+     "lang": null,
+     "sha256": "c1a07a146e6373deb42ddcd6958a8a178f1f748f3fe0474677546c562cf554e2",
+     "size": 417
+    },
+    {
+     "name": "firefox.adml",
+     "kind": "adml",
+     "lang": "de-DE",
+     "sha256": "cc88c8627866ff304d2fc421867616a5a6e0146f6040eedccabcd0e526b8ca5a",
+     "size": 172063
+    },
+    {
+     "name": "mozilla.adml",
+     "kind": "adml",
+     "lang": "de-DE",
+     "sha256": "cf5dd71f00b574aa99937eec9e72819344f4280550ce17923f88f1820be78ac6",
+     "size": 334
+    },
+    {
+     "name": "firefox.adml",
+     "kind": "adml",
+     "lang": "en-US",
+     "sha256": "de62c47f0dc6544a1b17f4366e926aecbf180a9a8086aa10dac6d11a86b67ed9",
+     "size": 142527
+    },
+    {
+     "name": "mozilla.adml",
+     "kind": "adml",
+     "lang": "en-US",
+     "sha256": "cf5dd71f00b574aa99937eec9e72819344f4280550ce17923f88f1820be78ac6",
+     "size": 334
+    },
+    {
+     "name": "firefox.adml",
+     "kind": "adml",
+     "lang": "fr-FR",
+     "sha256": "7a820038e9931d8364f8dbbfa56b92319400f8a18b1d946f2252a9fe86ba4831",
+     "size": 166173
+    },
+    {
+     "name": "mozilla.adml",
+     "kind": "adml",
+     "lang": "fr-FR",
+     "sha256": "cf5dd71f00b574aa99937eec9e72819344f4280550ce17923f88f1820be78ac6",
+     "size": 334
+    },
+    {
+     "name": "firefox.adml",
+     "kind": "adml",
+     "lang": "ru-RU",
+     "sha256": "04f8f367cac62f848780bab14da7b3e84bff07049b525a07717e6d2293513bdb",
+     "size": 221357
+    },
+    {
+     "name": "mozilla.adml",
+     "kind": "adml",
+     "lang": "ru-RU",
+     "sha256": "cf5dd71f00b574aa99937eec9e72819344f4280550ce17923f88f1820be78ac6",
+     "size": 334
+    }
+   ],
+   "admxCount": 2,
+   "policyCount": 426,
+   "namespaces": [
+    "Mozilla.Policies",
+    "Mozilla.Policies.Firefox"
+   ],
+   "namespaceFiles": {
+    "Mozilla.Policies.Firefox": "firefox.admx",
+    "Mozilla.Policies": "mozilla.admx"
+   },
+   "parseErrors": [],
+   "diff": {
+    "previous": "8.4",
+    "added": 2,
+    "removed": 0,
+    "changed": 0,
+    "details": {
+     "added": [
+      "Mozilla.Policies.Firefox:SpeechRecognition_Locked",
+      "Mozilla.Policies.Firefox:SpeechRecognition_Value"
+     ],
+     "removed": [],
+     "changed": []
+    }
+   }
+  },
   {
    "version": "8.4",
    "date": "2026-10-13",
@@ -6587,179 +6699,6 @@
    ],
    "admxCount": 2,
    "policyCount": 292,
-   "namespaces": [
-    "Mozilla.Policies",
-    "Mozilla.Policies.Firefox"
-   ],
-   "namespaceFiles": {
-    "Mozilla.Policies.Firefox": "firefox.admx",
-    "Mozilla.Policies": "mozilla.admx"
-   },
-   "parseErrors": [],
-   "backfilled": true,
-   "diff": {
-    "previous": "4.1",
-    "added": 2,
-    "removed": 0,
-    "changed": 0,
-    "details": {
-     "added": [
-      "Mozilla.Policies.Firefox:AppUpdatePin",
-      "Mozilla.Policies.Firefox:GoToIntranetSiteForSingleWordEntryInAddressBar"
-     ],
-     "removed": [],
-     "changed": []
-    }
-   }
-  },
-  {
-   "version": "4.1",
-   "date": "2022-07-26",
-   "discovered": "2022-07-26T00:00:00Z",
-   "url": "https://github.com/mozilla/policy-templates/releases/download/v4.1/policy_templates_v4.1.zip",
-   "sha256": "777fc55d3b63ee2bc873a663768b371a21f4689274ec4d8898bc029bebda0780",
-   "size": 189321,
-   "fingerprint": "https://github.com/mozilla/policy-templates/releases/download/v4.1/policy_templates_v4.1.zip|2022-07-26|189321",
-   "languages": [
-    "de-DE",
-    "en-US",
-    "es-ES",
-    "fr-FR",
-    "it-IT",
-    "ru-RU",
-    "zh-CN",
-    "zh-TW"
-   ],
-   "files": [
-    {
-     "name": "firefox.admx",
-     "kind": "admx",
-     "lang": null,
-     "sha256": "896005bde35189b63918b2de012dd517b360c0713d3f7a3ef03d9769b07cee8a",
-     "size": 193077
-    },
-    {
-     "name": "mozilla.admx",
-     "kind": "admx",
-     "lang": null,
-     "sha256": "63872a03337f0268085c43c45f1ef05cd2ce68e36bb54c63f0cd128985c76bb0",
-     "size": 342
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "de-DE",
-     "sha256": "0087ad221b518740ab6927d07b6dc3044b5ff74f1d0350d49264ce3629584dd1",
-     "size": 107970
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "de-DE",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "en-US",
-     "sha256": "d4f27185131107133a25755dc9a425af2300a73c2a667a2e0cce957c04bd250c",
-     "size": 90263
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "en-US",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "es-ES",
-     "sha256": "f88cd31ee209ac01b54354a2cf5d40934ba3742d7ca0650f3050f4f6816fb383",
-     "size": 100962
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "es-ES",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "fr-FR",
-     "sha256": "6cd7219722b2caccdfe1e4caf3f3800337dbeaadd58f0ef01a20b4d9de71a516",
-     "size": 102464
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "fr-FR",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "it-IT",
-     "sha256": "63f1b0e8e802f092298dae105d70d8de1ed3ef860faa87a4b82c60778a86b526",
-     "size": 100903
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "it-IT",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "ru-RU",
-     "sha256": "0e176c3c7eebdf648173467281f0d9ee2e0398e55b8604a76bc440b703ac597f",
-     "size": 131792
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "ru-RU",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "zh-CN",
-     "sha256": "041b9539a94b2cd90efe49d866fe65139a3a39649c37b4a4ef6b98c5bd56d231",
-     "size": 84004
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "zh-CN",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    },
-    {
-     "name": "firefox.adml",
-     "kind": "adml",
-     "lang": "zh-TW",
-     "sha256": "f313a1dbee06c14208c366a30963fcb9aeb7aea8369076b7b4c6bdb5eca94ed3",
-     "size": 86603
-    },
-    {
-     "name": "mozilla.adml",
-     "kind": "adml",
-     "lang": "zh-TW",
-     "sha256": "cd802549112e61044ba648d05db8b0edc446a3458d18333748b83c0fa49c9894",
-     "size": 259
-    }
-   ],
-   "admxCount": 2,
-   "policyCount": 290,
    "namespaces": [
     "Mozilla.Policies",
     "Mozilla.Policies.Firefox"

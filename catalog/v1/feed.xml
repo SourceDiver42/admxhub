@@ -2,8 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-08T15:32:56Z</updated>
+  <updated>2026-12-09T17:58:47Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:winget:1.30.320</id>
+    <title>Windows Package Manager (winget) 1.30.320</title>
+    <updated>2026-12-09T17:58:46Z</updated>
+    <link href="https://github.com/microsoft/winget-cli/releases/download/v1.30.320/DesktopAppInstallerPolicies.zip"/>
+    <summary>Windows Package Manager (winget) 1.30.320: 22 policies (+0 / -0 / ~0 since 1.29.380)</summary>
+  </entry>
+  <entry>
+    <id>urn:admxhub:firefox:8.5</id>
+    <title>Mozilla Firefox 8.5</title>
+    <updated>2026-12-09T17:58:22Z</updated>
+    <link href="https://github.com/mozilla/policy-templates/releases/download/v8.5/policy_templates_v8.5.zip"/>
+    <summary>Mozilla Firefox 8.5: 426 policies (+2 / -0 / ~0 since 8.4)</summary>
+  </entry>
+  <entry>
+    <id>urn:admxhub:edge:160.0.4443.8</id>
+    <title>Microsoft Edge 160.0.4443.8</title>
+    <updated>2026-12-09T17:57:28Z</updated>
+    <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a3851696-ef77-40f1-b7e7-bfd08bbdc46c/MicrosoftEdgePolicyTemplates.cab"/>
+    <summary>Microsoft Edge 160.0.4443.8: 927 policies (+1 / -0 / ~0 since 160.0.4435.0)</summary>
+  </entry>
+  <entry>
+    <id>urn:admxhub:chrome:159.0.8154.59</id>
+    <title>Google Chrome 159.0.8154.59</title>
+    <updated>2026-12-09T17:57:27Z</updated>
+    <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
+    <summary>Google Chrome 159.0.8154.59: 745 policies (+1 / -0 / ~0 since 158.0.8127.108)</summary>
+  </entry>
+  <entry>
+    <id>urn:admxhub:brave:1.101.63</id>
+    <title>Brave Browser 1.101.63</title>
+    <updated>2026-12-09T17:57:26Z</updated>
+    <link href="https://github.com/brave/brave-browser/releases/download/v1.101.63/policy_templates.zip"/>
+    <summary>Brave Browser 1.101.63: 775 policies (+1 / -0 / ~0 since 1.100.62)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:brave:1.100.62</id>
     <title>Brave Browser 1.100.62</title>
@@ -129,13 +164,6 @@
     <updated>2026-11-06T12:09:34Z</updated>
     <link href="https://github.com/brave/brave-browser/releases/download/v1.99.55/policy_templates.zip"/>
     <summary>Brave Browser 1.99.55: 774 policies (+2 / -0 / ~0 since 1.98.63)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:edge:159.0.4378.0</id>
-    <title>Microsoft Edge 159.0.4378.0</title>
-    <updated>2026-11-04T12:11:52Z</updated>
-    <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/757ff82b-a08c-4e74-bbfc-8227796f6972/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 159.0.4378.0: 919 policies (+2 / -0 / ~0 since 158.0.4370.61)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:chrome:157.0.8103.39</id>

@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-08T15:32:56Z",
+ "generated": "2026-12-09T17:58:47Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:13Z",
-    "lastSuccess": "2026-12-08T15:32:14Z",
+    "lastChecked": "2026-12-09T17:57:24Z",
+    "lastSuccess": "2026-12-09T17:57:25Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,18 +86,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-08T15:32:14Z",
-    "lastSuccess": "2026-12-08T15:32:14Z",
+    "lastChecked": "2026-12-09T17:57:25Z",
+    "lastSuccess": "2026-12-09T17:57:26Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "1.100.62",
-    "date": "2026-12-02",
-    "discovered": "2026-12-03T03:52:36Z",
-    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/policy_templates.zip",
-    "sha256": "8ddb10dfcfa9e1011f421db106493d875b3bbae6a698450f35dc98ac472cb97d",
-    "size": 6510996,
+    "version": "1.101.63",
+    "date": "2026-12-08",
+    "discovered": "2026-12-09T17:57:26Z",
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.101.63/policy_templates.zip",
+    "sha256": "2190c8f5bebae15d163119c0598c3a0421e1ee15861964730836747ad3149f3b",
+    "size": 6517341,
     "languages": [
      "de-DE",
      "en-US",
@@ -123,138 +123,138 @@
       "name": "brave.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "fff2dc6c72ab027bb1f0100490b179f5a9fe8143d16c98a6f03049136039d54c",
-      "size": 973392
+      "sha256": "6b0de6b9d313eca370f5ad3683c25dc910a4bd95678dcb6e7b6b38644c45c9ee",
+      "size": 975196
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "88c1ea853ea3ef5f0f635c3d5ce74fa1eaeed85e9f41e865fe416077d8b5bd67",
-      "size": 1469730
+      "sha256": "110114cfbb8af0b1104483f1b481c84cc8723841b80eed5a765cd7f555fc78b5",
+      "size": 1469542
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "3ca0c393072d42a8c98c3016659b42a82324f494851c49369592f9928ac6a615",
-      "size": 1260328
+      "sha256": "81ce6c5a94d6a7cb23c81b372ba753b6a4f8ea8caa6bdf1bf53a05d976482246",
+      "size": 1260472
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "bde39dcced008dd7af42d3bac4e2e9b8eeccad649a14ab5f1b3a5116c48a7cae",
-      "size": 1444728
+      "sha256": "9c4517bb38cc14887a3b6491b252707277ef25d63d7a8597740fb48c49859e57",
+      "size": 1444718
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "13b7139cc8e6eaf958bb94d41bca4c1531c5d541a3104f894022e9a8b5d62ed5",
-      "size": 1443038
+      "sha256": "41a4516d0ab33678d50a5828f784d031b8fd96c92661e3907a75a7aed32732b3",
+      "size": 1442756
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "0316a20a633816097bc241785288b83f4befb47146b31bf5bcb0a418b774cea5",
-      "size": 1473964
+      "sha256": "91286178e635a77c3e327d2b9a0a7d66539a8b4ed2cc1839b1cb04725e6c1fea",
+      "size": 1473820
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "814f10b02b20b1460ed23be4a230c30becd1b84a9eb089db5219142d7092b6c2",
-      "size": 1364168
+      "sha256": "58a971f57ea845901497a6cc73aa69c45b9a6af27b54ff16a2664154ecb0bcda",
+      "size": 1364048
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "a08bd1ccce7d1fb4dc54a761f3eec1d045575656b05763d09e2d1f1b97d8df05",
-      "size": 1457690
+      "sha256": "e00c5dda74c80b4e85c99dae8a1c006f520bb89d30b976ecfed8e62651292b2c",
+      "size": 1457316
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "ae49483327f243d01f73363f70b60cc360d81752b1cb61227e3fd15fba608f5a",
-      "size": 942774
+      "sha256": "62bdf9ddc0f003bdb827d550b017024fc08dda54a566d8d8314c74cecc839717",
+      "size": 943490
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "4e94bdffa0e8138e4993323b6122fe9277a1f7934c2418ecef1fc3ca8cb882da",
-      "size": 923872
+      "sha256": "b4c5e4576ffdfdbf9e40856d87c9d1ca2675135278a4f2cbc92dd16d72ef5375",
+      "size": 924504
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "88342c35703521ba686b127fa86f652c27289e692a7b2c09d143c31de7855eeb",
-      "size": 1400714
+      "sha256": "dc261d1ee98e26887fe25e00a688eedf2affef0a3b919b43dfc370ed1f6f4593",
+      "size": 1400526
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "d09a0145127c5ffade5c72e9ecf5bf612846b31a466f34128df3cb8fd2c9a519",
-      "size": 1391174
+      "sha256": "e56c0f01154c481d83d10cc88c9ffc55fe9c1b90a52f691d355f9cdbb6150233",
+      "size": 1391214
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "c5feeeb946647d5ef24b10d6780553e129b0db95f7a5eee5d21b88ad10e4e0b1",
-      "size": 1362220
+      "sha256": "3b531ea4d0e399bfa7f53db0f6a44e421937f8e2e2a286e6150d3db7a5ea7b70",
+      "size": 1361914
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "4a68f1e5d030079417999a15e51e3d82c14674a83fabc9228b6a5686a262e42d",
-      "size": 1232986
+      "sha256": "6f78fa4ad78961f5f386bdfffc85336587abc05a6d36feb1657a80beeda59e93",
+      "size": 1233146
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "f64d97cbe39cd1974128e7e40717d04923d0d20f741bf2831f364c10f18e9c00",
-      "size": 1399960
+      "sha256": "9c2aca25ca9ef383a9c9cdc6bc25a723ecc1d93dc0bf4233a9e4a4d2d473733e",
+      "size": 1399850
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "334754c62c7d1677255f0703c1607f7443aefdec6af906ca3d0199575d60ff22",
-      "size": 1378138
+      "sha256": "f0e1c00748088a7795dae49f608de95670a01ff7154c2c280a09cca2cf5bdf35",
+      "size": 1377748
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "c8a67bfa62dcd866c538e58740816775ba0721333b3382feee7ca6375d41f35e",
-      "size": 1387722
+      "sha256": "48d1761210949f8c00b7ad8370418ad91e9170f350f6d27ce0332e4738670ed0",
+      "size": 1387454
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "ec9a3c11a0f7a8ea96957487bebec3e4d9bcd7c388f163acc0dd05efa065a536",
-      "size": 799368
+      "sha256": "8b2676245cca095b8b0b0bf32a7b8ce0824d2e403b0ec1e22fb0e9837a6016db",
+      "size": 800046
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "697163cd7802fcf437f36c9f37122a2ca67870ee6f67bbd8239b2e01ab17b60c",
-      "size": 799394
+      "sha256": "d8ab0e3383ab5631634484d16ce89a5b60d83e05a77ced7a23d5824d80bf9816",
+      "size": 800056
      }
     ],
     "admxCount": 1,
-    "policyCount": 774,
+    "policyCount": 775,
     "namespaces": [
      "BraveSoftware.Policies.Brave"
     ],
@@ -263,12 +263,14 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "1.100.59",
-     "added": 0,
+     "previous": "1.100.62",
+     "added": 1,
      "removed": 0,
      "changed": 0,
      "details": {
-      "added": [],
+      "added": [
+       "BraveSoftware.Policies.Brave:GeminiChromeFileUploadSettings"
+      ],
       "removed": [],
       "changed": []
      }
@@ -290,18 +292,18 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:14Z",
-    "lastSuccess": "2026-12-08T15:32:14Z",
+    "lastChecked": "2026-12-09T17:57:26Z",
+    "lastSuccess": "2026-12-09T17:57:27Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "158.0.8127.108",
-    "date": "2026-12-01",
-    "discovered": "2026-12-01T22:41:46Z",
+    "version": "159.0.8154.59",
+    "date": "2026-12-09",
+    "discovered": "2026-12-09T17:57:27Z",
     "url": "https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip",
-    "sha256": "64f6199bfe3f3399f2a5c3dbc106066c0602cfbbcfc7ba121d6df93ec2d683d5",
-    "size": 123650747,
+    "sha256": "f81860b6fe184af7a0bc6dca737687726b346effc4fee61663ef8d8dabc465ac",
+    "size": 123568080,
     "languages": [
      "de-DE",
      "en-US",
@@ -327,8 +329,8 @@
       "name": "chrome.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "05117a165b47c3f86912376c82fec42a9c6edb58d8d72480bee1e895685aaf83",
-      "size": 929998
+      "sha256": "291041ebb5ffd272ed9744c0622c0be78dedd63d108a183dff9c639f0a8ce504",
+      "size": 931788
      },
      {
       "name": "google.admx",
@@ -341,8 +343,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "7ad7d5a7742f0f3bfa71e26b4d58e97326a603ff24eda5f025459efd56623c2a",
-      "size": 1436544
+      "sha256": "f212ce5ad36c9c1046b3bd6e94b0e20df2f7c8b0d1ad746e5bfd7862511b54aa",
+      "size": 1436372
      },
      {
       "name": "google.adml",
@@ -355,8 +357,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "378f765284535d970f63e204ea9a78d7d184f20d15963c6637ee855769030894",
-      "size": 1226538
+      "sha256": "ad6b94f15ca892dffa4405f6c25389083a6bc7ba8ea4461ac015304fb78934b5",
+      "size": 1226698
      },
      {
       "name": "google.adml",
@@ -369,8 +371,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "0607112c9f38523cb2e6d3b74a844c6ae4cbbb4aa82dd0006f5e06184d985332",
-      "size": 1411540
+      "sha256": "b3947d9c42dfa5d19d60b1dbf07995337502df813743a89c3eb806b8a74d0088",
+      "size": 1411546
      },
      {
       "name": "google.adml",
@@ -383,8 +385,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "2624dd00df9f5556490d2e8a6fb1c46d2c87be83f706ecc4c6f7276602c2d837",
-      "size": 1409900
+      "sha256": "e150924c2dc18bb9bc17fb15511e97f35f304d71a8c905d963ab130c1c835f5f",
+      "size": 1409634
      },
      {
       "name": "google.adml",
@@ -397,8 +399,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "4638c903cfdfad8871bf4f4117dead794480ff6a524823be03196fb3c14b5693",
-      "size": 1440666
+      "sha256": "664430dc45b63f1c705f81b670065931cafbc1647cecc0e7f6097eb349f10f20",
+      "size": 1440538
      },
      {
       "name": "google.adml",
@@ -411,8 +413,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "eb95d64f3a5a819fa91562a794df1891ba3a80cb417e86f6010af4672103d15e",
-      "size": 1330736
+      "sha256": "073d37ea7853e0f319b3cc5cacf71201b91ed4dcc7fc24aba7e73ec7d16cf93a",
+      "size": 1330632
      },
      {
       "name": "google.adml",
@@ -425,8 +427,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "d2e0c818f05831a629a07d6c07c11c8605d86b066ad9036c3e580b36b0053ba9",
-      "size": 1424570
+      "sha256": "eab9bceccabfbfe8eef48bcb8e95188f0a2ff93da8591798d82965964b662c9c",
+      "size": 1424212
      },
      {
       "name": "google.adml",
@@ -439,8 +441,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "eb70c766d4f6e6646c2da9dabc36f34773e0fed89e40e9668ca010390c72a1ca",
-      "size": 907914
+      "sha256": "ea79a5477b9e1853be1457d539890366b2d949431842ee81f2745464b98e2cb6",
+      "size": 908646
      },
      {
       "name": "google.adml",
@@ -453,8 +455,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "8779b1b0c4306e24a254667b82a95afc2f9675d747cb180aa8ce83d54387f8c8",
-      "size": 888888
+      "sha256": "9741b9a63552e36643bde11ef0b5a212dfa7008f66e29c7cac41232869218f57",
+      "size": 889536
      },
      {
       "name": "google.adml",
@@ -467,8 +469,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "78d9c328bcb9215e817ff911cb4e79dfde3e14b59f3d6aba68179ff14028ce00",
-      "size": 1367438
+      "sha256": "f9d4937b5ae6e49e852f5ab143acac738a2f46d135699e5b3e0363ec15a15fa9",
+      "size": 1367266
      },
      {
       "name": "google.adml",
@@ -481,8 +483,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "34c0fc36581ada6946515dd65084e2b54b34820d5fdb286a93b57a8d0a24764b",
-      "size": 1357822
+      "sha256": "e12ec6bf3858cc10bef800994ee7cf3c0f9b2e9b2ed379eae46aea601d2e89d1",
+      "size": 1357878
      },
      {
       "name": "google.adml",
@@ -495,8 +497,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "9321f8eafda368d1ff2e96f3dd880d721fb01e47faf49b9264e6c392271de561",
-      "size": 1329248
+      "sha256": "787a9e3c7d3c4cc635c0b52880f4390316ff47329eebb64c5f80b0d3740d642d",
+      "size": 1328958
      },
      {
       "name": "google.adml",
@@ -509,8 +511,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "217cee38ebbbf3f668ef0b7d1c388db44761a0e05eaee1ba1f488b7dd59d6486",
-      "size": 1199042
+      "sha256": "869e07c4b4073e495dd9109ffa8802695c97a4bbb8337359a17eab443a84f122",
+      "size": 1199218
      },
      {
       "name": "google.adml",
@@ -523,8 +525,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "f303fcd3a5dbcd07977b955ff9b968ba7d02d5f4562b9046cfb98b711f9a0a2b",
-      "size": 1366568
+      "sha256": "ae12e060b15dc8b2618e92350981db1259305ab45b5f8e9efc2bb50978e8c68c",
+      "size": 1366474
      },
      {
       "name": "google.adml",
@@ -537,8 +539,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "874a3befbe873d17c626f3401e6c8185c8368eb61e616f3bf358df526ed48f76",
-      "size": 1344726
+      "sha256": "7f884acd5c2641c3c6ca5f18e7aa55fe8399e7abb12e07dd400a2af00079149e",
+      "size": 1344352
      },
      {
       "name": "google.adml",
@@ -551,8 +553,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "f7828af5dd6919c77f0f4c668aef4378b63f75a437cb58f3abe0294cb9a0a544",
-      "size": 1354286
+      "sha256": "c627a2525ed032203335a372f236d2653891f0279d260bc6c79bd256049431e6",
+      "size": 1354034
      },
      {
       "name": "google.adml",
@@ -565,8 +567,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "d78a66c640135efd29314713c2bc8b50c88247e5e9c4a6789e7498d1c216e776",
-      "size": 763968
+      "sha256": "1df637487434916ad714833841663a0eaae73e27a8b5055a947e072220007019",
+      "size": 764662
      },
      {
       "name": "google.adml",
@@ -579,8 +581,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "3e97f994282f0810e7200ae4c1a367fad1b538cbbe492822dc4b3be8a41db46d",
-      "size": 763994
+      "sha256": "fb7a353d21687fd268da53a66c8ac49fa04f74fa1bbc66829e331fdc6acfff9a",
+      "size": 764672
      },
      {
       "name": "google.adml",
@@ -591,7 +593,7 @@
      }
     ],
     "admxCount": 2,
-    "policyCount": 744,
+    "policyCount": 745,
     "namespaces": [
      "Google.Policies",
      "Google.Policies.Chrome"
@@ -602,18 +604,20 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "158.0.8127.89",
-     "added": 0,
+     "previous": "158.0.8127.108",
+     "added": 1,
      "removed": 0,
      "changed": 0,
      "details": {
-      "added": [],
+      "added": [
+       "Google.Policies.Chrome:GeminiChromeFileUploadSettings"
+      ],
       "removed": [],
       "changed": []
      }
     }
    },
-   "versionCount": 9
+   "versionCount": 10
   },
   {
    "id": "edge",
@@ -629,18 +633,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-08T15:32:14Z",
-    "lastSuccess": "2026-12-08T15:32:14Z",
+    "lastChecked": "2026-12-09T17:57:27Z",
+    "lastSuccess": "2026-12-09T17:57:28Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "160.0.4435.0",
-    "date": "2026-12-01",
-    "discovered": "2026-12-01T22:41:47Z",
-    "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f67e03d-700b-421d-87a6-4fa1569655fa/MicrosoftEdgePolicyTemplates.cab",
-    "sha256": "bff17e40663feb807218f46a5ab03725681fb6f90fbe50f1f90115890f5e2d9e",
-    "size": 19488570,
+    "version": "160.0.4443.8",
+    "date": "2026-12-08",
+    "discovered": "2026-12-09T17:57:28Z",
+    "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a3851696-ef77-40f1-b7e7-bfd08bbdc46c/MicrosoftEdgePolicyTemplates.cab",
+    "sha256": "08292b112428d230b14be78d17a598012d8efb3fd7513a9e75fc5bfff124e3f5",
+    "size": 19513379,
     "languages": [
      "cs-CZ",
      "da-DK",
@@ -670,8 +674,8 @@
       "name": "msedge.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "e0405e3f73dbd676a83b3fbb62248ed6472e63a449e7159c5b796e40fe910e05",
-      "size": 1136852
+      "sha256": "03f4534f2ccc1755bbd655618f5d406b0a1ea91ff56ccb911437e1bf6d00a013",
+      "size": 1137894
      },
      {
       "name": "msedgeupdate.admx",
@@ -684,15 +688,15 @@
       "name": "msedgewebview2.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "d3a4d49c59bb179a19dffaa0e5b2083db408b220a5f320fe760c324ff2719605",
+      "sha256": "af3fe079530be65ed087fcd4edf6a7c8c1f511b8b6298023e3a16040df4a03bb",
       "size": 23168
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "cs-CZ",
-      "sha256": "0df7a0b7220abe50bfcf7815c026500968d27152f6124fe71b81405caf8526c0",
-      "size": 1963232
+      "sha256": "3d1f45038e1d063de289e431338d24172479ff5d154da1ff6d89e7aad44223aa",
+      "size": 1965110
      },
      {
       "name": "msedgeupdate.adml",
@@ -705,15 +709,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "cs-CZ",
-      "sha256": "ff95e4ce67b32092fa456525ace03421f84af368d86e8ef8bf66f87a811077e9",
+      "sha256": "13ca9adcb050a048388af0ceb8ecbedcf8d07958e8b3c6d13f4cea9db91d2c86",
       "size": 48226
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "da-DK",
-      "sha256": "0db3169eb12966ae0fcfbcccd5660d7000d5524d01c5a11fabd98c93a8203f58",
-      "size": 2028170
+      "sha256": "01f52846f0780f35ab0834f3d09990e9b9f5719008e3447ff350b435ee4b1af3",
+      "size": 2030080
      },
      {
       "name": "msedgeupdate.adml",
@@ -726,15 +730,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "da-DK",
-      "sha256": "91bbb8327c70b962c64965934aa2b8dea17ea10a1de4b682f0909ff4ad17af4f",
+      "sha256": "b812ee4c4ab3c5a77db514458b276a43d76f0e506b0b498dd85ada7d402effe1",
       "size": 50216
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "8e28eb08863544e473bd50b30f5bb4e7453081edf1ace78d271598e26dd2db26",
-      "size": 2184236
+      "sha256": "40e94b33ba68a40335e9d1143e080879f0849514fe324c09a59788ca936c5506",
+      "size": 2186470
      },
      {
       "name": "msedgeupdate.adml",
@@ -747,15 +751,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "569953c4146699c845be96b30c323c0d5d21534f8657056f363c268c72dc57f4",
+      "sha256": "01920c8be4541ce3919284bc71fcc462d6b95258a20f1fdea0fec1a507ef0683",
       "size": 54258
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "el-GR",
-      "sha256": "3327cb6a4af32ecbb2d4546ffa0c989360a5afa01891837c31b75221d22bdc50",
-      "size": 2336432
+      "sha256": "6ad8cca6988d5c74b43d94803527d131ff2045b4d87a878661de6d0030b64b8e",
+      "size": 2338630
      },
      {
       "name": "msedgeupdate.adml",
@@ -768,15 +772,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "el-GR",
-      "sha256": "600b83233ea35d5ea721fb6e4693739e669f51e36c8b4e4ad94fefb634e4f85f",
+      "sha256": "3783fc2668fed51b6cf0c9a44a1f195af3a7e422cd8eb2e26fb9282ec12de93a",
       "size": 57554
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "c4d52b580beba44ebf749991a7f890a2f3b863ee952b73e343d9c6268f7b1a36",
-      "size": 1857766
+      "sha256": "da1e0ecd4ba5457217273eb6c2b2ed7d72fc272b8bf990d213d55a48ea461ed5",
+      "size": 1859532
      },
      {
       "name": "msedgeupdate.adml",
@@ -789,15 +793,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "e618e3caad15eb2198423e702d6cbfdc19f8a103de69cd9cc710bb0ab6027314",
+      "sha256": "f3c2d0612e729c2c5e85eba6d9b6fc9e45c79f6721c6c42692d38114490ee05a",
       "size": 47280
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "a9892d8c123f7f7f0e822638f3b66d5f2529d6647fdd54e59fe07725560417b4",
-      "size": 2184948
+      "sha256": "a0eb86aa23d410cb4499e9e37affe5c0117b383dd0319ddb99485c79227cc09e",
+      "size": 2187154
      },
      {
       "name": "msedgeupdate.adml",
@@ -810,15 +814,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "fb5f9d76e6f64d43b846be9921d16b41cad90e5007d08456cb713ededc479e6a",
+      "sha256": "d42c8b8d19202bc41727720bc523f80c67e52642669c83b5cd61339aa44788da",
       "size": 55212
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "fi-FI",
-      "sha256": "2e179d75883f6548819c89e6549e3f5d6136a341144e60091d375296982ce178",
-      "size": 2040420
+      "sha256": "045981fe22fe8bec1585ede56ed153d4523cd653939fe6becf4c932ab51c26e5",
+      "size": 2042378
      },
      {
       "name": "msedgeupdate.adml",
@@ -831,15 +835,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "fi-FI",
-      "sha256": "2b4cdc09423376578faa2d02ba97bee233baf43bc5fadc168625fd68ea77deab",
+      "sha256": "063002110e4d6264ef42b37972f4c6b73b8d4b6b3389b4eddf01e6c38a24cb57",
       "size": 49868
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "2cae6134000fc2c1f02e81d48484d00abeef8179599aac511cb550c1f1ece950",
-      "size": 2227936
+      "sha256": "cc4f5ba564a6a044f797640f5763ce0c808d2f9ac034880855eef2d49268c0f4",
+      "size": 2230128
      },
      {
       "name": "msedgeupdate.adml",
@@ -852,15 +856,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "f3d33e74f5410e222d712f0551e0a31fe9186f71cd510fd0d621be7073e0bb4f",
+      "sha256": "2ed322a4237cdd818c10f70c5270c85f18b7f24820f6486f72f0dee6a840f94e",
       "size": 55518
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "hu-HU",
-      "sha256": "dbf4eb669774d9d01e1eaca606998df17db6608cf5dda8ef525f53a922d6fe12",
-      "size": 2155386
+      "sha256": "c5538ea6ee0260bb8c76c0b757c6b78cffcffe00672541b2691c3234ecd2ec8f",
+      "size": 2157436
      },
      {
       "name": "msedgeupdate.adml",
@@ -873,15 +877,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "hu-HU",
-      "sha256": "32fb3382f9fd6f3503d8879959e31c229dd1069903068874dbca4f8941f66008",
+      "sha256": "e531bce690ea55f6bfdcfeec9186aecbb6b60b3f123f7269e490679f7c5b1f80",
       "size": 52648
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "35a357d45a8584bc3ab5d596d6501e0697842f6e816fc16712a90b9c55635089",
-      "size": 2149640
+      "sha256": "13108486751669a4158874f86a250ba55aad7a2cc987f5cb155140d943795ccd",
+      "size": 2151756
      },
      {
       "name": "msedgeupdate.adml",
@@ -894,15 +898,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "e3282dd200f0132186e6c7ea78725098de37e873670cc1e5e3ece68e86572154",
+      "sha256": "23f9d5dd7ce56c6e3c6e41a2d32c9c193545a3bc74a747e9618583e44570ca0e",
       "size": 53920
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "97ee57945a72012d9f0be79fd9757d29a86062f80059d032fa3d895d2056ccad",
-      "size": 1335758
+      "sha256": "6e3e40d19c412f31ecde472c95091bfe32bbb6ebc366146e56be522eec0758d2",
+      "size": 1336934
      },
      {
       "name": "msedgeupdate.adml",
@@ -915,15 +919,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "1d51d8ab1d01ba389e47792f2533387fb4545aac337b16c8443dd12044e9bfaf",
+      "sha256": "ac2b9fb3e8ce3664f5a361b998f475b85c0e4c37feb477097c67625f75f1974c",
       "size": 32564
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "da61a2d8488ae9f86bc68abf5cf73445a10dd85d6d6e6e3ad3861046b4ceb6be",
-      "size": 1303254
+      "sha256": "cdf5969cfdf4309805a128bcbc830b9a42441e76e918cfb7b53591fd91d3fee8",
+      "size": 1304404
      },
      {
       "name": "msedgeupdate.adml",
@@ -936,15 +940,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "7e810581c41d3de98433898bbc6cbf3c09028f5421786964188dd62b7f4c70c4",
+      "sha256": "469a6ebf8d11796b6d0dfa173c063ac18c0911f6247633f403d4fd6169356c3f",
       "size": 32126
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "nb-NO",
-      "sha256": "7e88b1a87dbd68e9a8d0d592bd34cfbb48f66a23e96325386fb7fa3edd9c8f76",
-      "size": 1983646
+      "sha256": "c1879246a87b0f3291171799a3d8cc78d9f23b0f4339c663295bb45c6ae2ed88",
+      "size": 1985554
      },
      {
       "name": "msedgeupdate.adml",
@@ -957,15 +961,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "nb-NO",
-      "sha256": "f4ead4d630f5e41f394263eb9fd0108ace4f51d2090fafaeec04d40a61d43e57",
+      "sha256": "445d0525e483f50b22159fd3dbff5bc695c3648bac422a0eadf2f6750da83df8",
       "size": 49124
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "10dc7fcaee09331ac767560b2874fe54b2e20c42a52551155406ca696dcaf47a",
-      "size": 2102598
+      "sha256": "43f510876f585fcd1a2ac31ecdc9582c564dae2a430b2de93447c11113a5fff6",
+      "size": 2104808
      },
      {
       "name": "msedgeupdate.adml",
@@ -978,15 +982,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "b694beaedc3731400a2281e93520993d372c80f8de6cf3b218369a23f0d85402",
+      "sha256": "0f55ddc607986e9b5b88234a57aa3e50f8f24cf71ad5b413f3beb0d8a1874112",
       "size": 51822
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "pl-PL",
-      "sha256": "32efa467133740e9785500939039a49051f4e3991d26fb40c6efbc9aaef2b0fc",
-      "size": 2163408
+      "sha256": "7941ab4831a185f1da368c83a94040aa08b04f0a60510419dd21da8478069a88",
+      "size": 2165624
      },
      {
       "name": "msedgeupdate.adml",
@@ -999,15 +1003,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "pl-PL",
-      "sha256": "e854b3dbafa23dd9cfdc32b1eddb5f73aa634840e2cbaf7dbb561a0442dd1600",
+      "sha256": "c258bf0dd0fbce8a0e8643d9331022ad03da454854cd44dc2b4ad3c2f3803800",
       "size": 53236
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "fcc86c89a7deabcba23e88b49fe85fc4c89047144fd59cfb731100a4b5ad7a69",
-      "size": 2092262
+      "sha256": "7446b5e274a87b1b118d1e245f1a512444266e038af2196300bce15d1e8193e8",
+      "size": 2094304
      },
      {
       "name": "msedgeupdate.adml",
@@ -1020,15 +1024,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "3afa7c618c64c1bfe8e6c97eea29ab493f32478dbd2ad71f69ff55109a0ec529",
+      "sha256": "736e396169a519545f694aa02cd2cba7adf5fd61e192f1e0e2e082096b4f7820",
       "size": 52040
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "pt-PT",
-      "sha256": "0caf656349c4f508f81bb24ad57dea6b7327d8cb0c456070e15ca06f672b80d0",
-      "size": 2112438
+      "sha256": "e29e5e38b296a44cbb3b618a9ff26f8ab5cac0627d2e269dc459f5f653d8bc96",
+      "size": 2114604
      },
      {
       "name": "msedgeupdate.adml",
@@ -1041,15 +1045,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "pt-PT",
-      "sha256": "a16422b8fffedc3353869ed91c11aa105b776116ca2fced92f721f30530f7890",
+      "sha256": "8523209c3861ae697ab82f2cebb4e0376f6b71a024f4c402f434e0aad13d26e2",
       "size": 52786
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "4080a7978291bdb51d1abd9dd1bf1ee8bf005d14b4340e6214b53558f928c629",
-      "size": 2097840
+      "sha256": "79a40744ae51721e8083569195f002d69cfab32c397b27dad5b99e096f5d3e7f",
+      "size": 2099844
      },
      {
       "name": "msedgeupdate.adml",
@@ -1062,15 +1066,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "fcc48db9433a2f012305bc4282da7fb53629021475831b19e0d22bf8de29b5a9",
+      "sha256": "9a27a3ed54e73fa8a8406cf2c8c9a8bdfbf8073022ec4b1e8f61f17e00b658aa",
       "size": 53594
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "sv-SE",
-      "sha256": "f9c9aedd3abbd68691eedc30d47654e35302c23829f3ef9e83cdd034b81614d3",
-      "size": 1992302
+      "sha256": "b3147718ec8819e7c6c26af429af70b5eb45c84361838ef303a95d435a470a25",
+      "size": 1994210
      },
      {
       "name": "msedgeupdate.adml",
@@ -1083,15 +1087,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "sv-SE",
-      "sha256": "a3732eb698664f5a87ba5b6ff5cfca5ac49b43df5a8b13e460d0336058231520",
+      "sha256": "45d460a208b7cd1b8d48ec634de6c1e914b125e38983d68bf680c6b126ce78e5",
       "size": 49254
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "5034ad32d8f1e09fbef1107601f50d21dfa993f83e96f64c9c50067a05258d56",
-      "size": 2016970
+      "sha256": "b16dd21cbe9f93869e772a8feafa2f21807ffd35be161bc996cb4c080d029e33",
+      "size": 2018740
      },
      {
       "name": "msedgeupdate.adml",
@@ -1104,15 +1108,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "5f461f9831aec05dec01cf81e01b5dcb6f90a9dceb983e15d644c04e61fc4af3",
+      "sha256": "cca1dff6a281081c30b77cd7c9d56dcf54f74fd330c07f74d16a7d89a67cd54d",
       "size": 50010
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "ad6aa960c1dd47235408f28e5dc42bbba4806eb3dfc23849c61c30d621ce8f61",
-      "size": 1057876
+      "sha256": "af7924b6c264167ac852d86e518a8c9d1457c460a8032a60a0daee4697444f09",
+      "size": 1058694
      },
      {
       "name": "msedgeupdate.adml",
@@ -1125,15 +1129,15 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "194107beaebd8260ccbc405683eebbd8846a67c7648a27582c543481042fe092",
+      "sha256": "79df60229d3a63ff91b47d649dfd0630eae0ba42241d5dc5281d4a8530584946",
       "size": 26072
      },
      {
       "name": "msedge.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "aa6f6c9fd4f7944586a0f56307127320cfe8d328f733380d75055ab58b86ac5e",
-      "size": 1070798
+      "sha256": "f67d0940ab571b0e89630e061c1c3cf6b5a0fe69a293e2e9e91dfb056b67760b",
+      "size": 1071654
      },
      {
       "name": "msedgeupdate.adml",
@@ -1146,12 +1150,12 @@
       "name": "msedgewebview2.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "c6ab6b86c376a28615c88d234a470a57f9b116a793992b86783aa7a7a9eae132",
+      "sha256": "c835befb3eb453d2b3b71e6c93cd9a19be718c0fd9ff452331e385c5e0379051",
       "size": 26416
      }
     ],
     "admxCount": 3,
-    "policyCount": 926,
+    "policyCount": 927,
     "namespaces": [
      "Microsoft.Policies.Edge",
      "Microsoft.Policies.Update",
@@ -1164,14 +1168,13 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "160.0.4416.0",
-     "added": 2,
+     "previous": "160.0.4435.0",
+     "added": 1,
      "removed": 0,
      "changed": 0,
      "details": {
       "added": [
-       "Microsoft.Policies.Edge:BatterySaverModeAvailability",
-       "Microsoft.Policies.Edge:BatterySaverModeAvailability_recommended"
+       "Microsoft.Policies.Edge:CommercialCopilotContextMenuEnabled"
       ],
       "removed": [],
       "changed": []
@@ -1194,18 +1197,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-08T15:32:31Z",
-    "lastSuccess": "2026-12-08T15:32:31Z",
+    "lastChecked": "2026-12-09T17:58:22Z",
+    "lastSuccess": "2026-12-09T17:58:22Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "8.4",
-    "date": "2026-10-13",
-    "discovered": "2026-10-25T13:30:57Z",
-    "url": "https://github.com/mozilla/policy-templates/releases/download/v8.4/policy_templates_v8.4.zip",
-    "sha256": "287fb7d5ae5100f0a24c0ec8e025b3dd80a24c001ad7b5c3a91cc2c4616d58ea",
-    "size": 188498,
+    "version": "8.5",
+    "date": "2026-12-09",
+    "discovered": "2026-12-09T17:58:22Z",
+    "url": "https://github.com/mozilla/policy-templates/releases/download/v8.5/policy_templates_v8.5.zip",
+    "sha256": "48372916442043b52cfe5a366b99230a464430c9893243d9d57849b77315b379",
+    "size": 189039,
     "languages": [
      "de-DE",
      "en-US",
@@ -1217,8 +1220,8 @@
       "name": "firefox.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "6f32bc4afc7bf141c9713598122d0786a981f318112b6d09ca1caf1399d26f05",
-      "size": 270991
+      "sha256": "25bf64bb32ce7383b40a9399ee9c74cb72bc58668d2a2d310bfed72bde883f60",
+      "size": 272560
      },
      {
       "name": "mozilla.admx",
@@ -1231,8 +1234,8 @@
       "name": "firefox.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "e555e2f07402c0993b53ea55c913f403941c05f34378b5fab823a666df28d483",
-      "size": 171164
+      "sha256": "cc88c8627866ff304d2fc421867616a5a6e0146f6040eedccabcd0e526b8ca5a",
+      "size": 172063
      },
      {
       "name": "mozilla.adml",
@@ -1245,8 +1248,8 @@
       "name": "firefox.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "387788a86cc584660843be619b4719c1565bfb33a895a1a34af5e6e83ae89302",
-      "size": 141763
+      "sha256": "de62c47f0dc6544a1b17f4366e926aecbf180a9a8086aa10dac6d11a86b67ed9",
+      "size": 142527
      },
      {
       "name": "mozilla.adml",
@@ -1259,8 +1262,8 @@
       "name": "firefox.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "490fb3389b2add7a6c8c801fd9697925707c3e0e4ad786b00f25580b979d7e61",
-      "size": 165266
+      "sha256": "7a820038e9931d8364f8dbbfa56b92319400f8a18b1d946f2252a9fe86ba4831",
+      "size": 166173
      },
      {
       "name": "mozilla.adml",
@@ -1273,8 +1276,8 @@
       "name": "firefox.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "fb44ed34899ab434f7529df31d354e484872f72d8d5f4f838d74d7425610d215",
-      "size": 220121
+      "sha256": "04f8f367cac62f848780bab14da7b3e84bff07049b525a07717e6d2293513bdb",
+      "size": 221357
      },
      {
       "name": "mozilla.adml",
@@ -1285,7 +1288,7 @@
      }
     ],
     "admxCount": 2,
-    "policyCount": 424,
+    "policyCount": 426,
     "namespaces": [
      "Mozilla.Policies",
      "Mozilla.Policies.Firefox"
@@ -1296,26 +1299,17 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "8.3",
-     "added": 9,
+     "previous": "8.4",
+     "added": 2,
      "removed": 0,
-     "changed": 1,
+     "changed": 0,
      "details": {
       "added": [
-       "Mozilla.Policies.Firefox:ContentAnalysis_InterceptionPoints_ClipboardCopy",
-       "Mozilla.Policies.Firefox:ContentAnalysis_InterceptionPoints_ClipboardCopy_PlainTextOnly",
-       "Mozilla.Policies.Firefox:ContentAnalysis_MaxConnectionsCount",
-       "Mozilla.Policies.Firefox:FirefoxSuggest_OnlineEnabled",
-       "Mozilla.Policies.Firefox:GenerativeAI_SmartWindow",
-       "Mozilla.Policies.Firefox:RelaunchRequired_NotificationPeriodHours",
-       "Mozilla.Policies.Firefox:RelaunchRequired_RestartTimeOfDay_Hour",
-       "Mozilla.Policies.Firefox:RelaunchRequired_RestartTimeOfDay_Minute",
-       "Mozilla.Policies.Firefox:SearchEngines_DefaultPrivate"
+       "Mozilla.Policies.Firefox:SpeechRecognition_Locked",
+       "Mozilla.Policies.Firefox:SpeechRecognition_Value"
       ],
       "removed": [],
-      "changed": [
-       "Mozilla.Policies.Firefox:ContentAnalysis_InterceptionPoints_DragAndDrop_PlainTextOnly"
-      ]
+      "changed": []
      }
     }
    },
@@ -1335,8 +1329,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:32Z",
-    "lastSuccess": "2026-12-08T15:32:33Z",
+    "lastChecked": "2026-12-09T17:58:23Z",
+    "lastSuccess": "2026-12-09T17:58:24Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1403,8 +1397,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:33Z",
-    "lastSuccess": "2026-12-08T15:32:33Z",
+    "lastChecked": "2026-12-09T17:58:24Z",
+    "lastSuccess": "2026-12-09T17:58:24Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1488,8 +1482,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:33Z",
-    "lastSuccess": "2026-12-08T15:32:43Z",
+    "lastChecked": "2026-12-09T17:58:24Z",
+    "lastSuccess": "2026-12-09T17:58:34Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1732,8 +1726,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-08T15:32:43Z",
-    "lastSuccess": "2026-12-08T15:32:43Z",
+    "lastChecked": "2026-12-09T17:58:34Z",
+    "lastSuccess": "2026-12-09T17:58:35Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1802,8 +1796,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:44Z",
-    "lastSuccess": "2026-12-08T15:32:45Z",
+    "lastChecked": "2026-12-09T17:58:36Z",
+    "lastSuccess": "2026-12-09T17:58:36Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1870,8 +1864,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-08T15:32:45Z",
-    "lastSuccess": "2026-12-08T15:32:55Z",
+    "lastChecked": "2026-12-09T17:58:36Z",
+    "lastSuccess": "2026-12-09T17:58:45Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40033,17 +40027,17 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-08T15:32:55Z",
-    "lastSuccess": "2026-12-08T15:32:55Z",
+    "lastChecked": "2026-12-09T17:58:45Z",
+    "lastSuccess": "2026-12-09T17:58:46Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "1.29.380",
-    "date": "2026-09-21",
-    "discovered": "2026-10-25T13:31:22Z",
-    "url": "https://github.com/microsoft/winget-cli/releases/download/v1.29.380/DesktopAppInstallerPolicies.zip",
-    "sha256": "a0793f0832ba540a55848deeee271c3686f2149cb4ead7fe72be2417c9f62605",
+    "version": "1.30.320",
+    "date": "2026-12-08",
+    "discovered": "2026-12-09T17:58:46Z",
+    "url": "https://github.com/microsoft/winget-cli/releases/download/v1.30.320/DesktopAppInstallerPolicies.zip",
+    "sha256": "032bd82c60477d9ac54dea2a069d591afea26b85c4f177d67dad270a377ca66d",
     "size": 41003,
     "languages": [
      "de-DE",
@@ -40154,7 +40148,7 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "1.29.290",
+     "previous": "1.29.380",
      "added": 0,
      "removed": 0,
      "changed": 0,
@@ -40165,7 +40159,7 @@
      }
     }
    },
-   "versionCount": 24
+   "versionCount": 25
   }
  ],
  "warnings": []
