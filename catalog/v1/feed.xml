@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-09T17:58:47Z</updated>
+  <updated>2026-12-10T19:47:38Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:edge:161.0.4451.0</id>
+    <title>Microsoft Edge 161.0.4451.0</title>
+    <updated>2026-12-10T19:45:28Z</updated>
+    <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ac69edb-0046-43a1-b491-f8f7859b2e3e/MicrosoftEdgePolicyTemplates.cab"/>
+    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.8)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:winget:1.30.320</id>
     <title>Windows Package Manager (winget) 1.30.320</title>
@@ -129,13 +136,6 @@
     <updated>2026-11-12T12:46:14Z</updated>
     <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
     <summary>Google Chrome 157.0.8103.79: 744 policies (+0 / -0 / ~0 since 157.0.8103.51)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:edge:159.0.4393.0</id>
-    <title>Microsoft Edge 159.0.4393.0</title>
-    <updated>2026-11-11T11:54:24Z</updated>
-    <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/4c54a2f1-e7a0-49fc-86ff-7a15cbd1360a/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 159.0.4393.0: 918 policies (+1 / -2 / ~0 since 159.0.4378.0)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.99.56</id>
