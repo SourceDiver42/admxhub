@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-10T19:47:38Z</updated>
+  <updated>2026-12-11T20:58:39Z</updated>
   <generator>admxhub 0.1.0</generator>
   <entry>
     <id>urn:admxhub:edge:161.0.4451.0</id>
     <title>Microsoft Edge 161.0.4451.0</title>
     <updated>2026-12-10T19:45:28Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ac69edb-0046-43a1-b491-f8f7859b2e3e/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.8)</summary>
+    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.13)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:winget:1.30.320</id>
@@ -100,7 +100,7 @@
     <title>Microsoft Edge 160.0.4408.0</title>
     <updated>2026-11-20T12:57:02Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/031828f8-dfa6-4227-9625-0b00fa255066/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.48)</summary>
+    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.55)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.100.58</id>

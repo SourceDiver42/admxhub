@@ -12,10 +12,10 @@
  "mirror": false,
  "history": false,
  "status": {
-  "lastChecked": "2026-12-10T19:46:15Z",
-  "lastSuccess": "2026-12-09T17:58:24Z",
-  "error": "fslogix: The read operation timed out",
-  "consecutiveFailures": 1
+  "lastChecked": "2026-12-11T20:58:17Z",
+  "lastSuccess": "2026-12-11T20:58:18Z",
+  "error": null,
+  "consecutiveFailures": 0
  },
  "versions": [
   {
