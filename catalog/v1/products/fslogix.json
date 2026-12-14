@@ -12,10 +12,10 @@
  "mirror": false,
  "history": false,
  "status": {
-  "lastChecked": "2026-12-13T19:09:24Z",
-  "lastSuccess": "2026-12-12T19:43:52Z",
-  "error": "no .admx/.adml files found in the download (extracted: download, download/www.bing.com, x)",
-  "consecutiveFailures": 1
+  "lastChecked": "2026-12-14T20:58:05Z",
+  "lastSuccess": "2026-12-14T20:58:06Z",
+  "error": null,
+  "consecutiveFailures": 0
  },
  "versions": [
   {

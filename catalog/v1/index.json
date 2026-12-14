@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-13T19:10:35Z",
+ "generated": "2026-12-14T20:58:29Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:08:30Z",
-    "lastSuccess": "2026-12-13T19:08:30Z",
+    "lastChecked": "2026-12-14T20:57:07Z",
+    "lastSuccess": "2026-12-14T20:57:07Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-13T19:08:30Z",
-    "lastSuccess": "2026-12-13T19:08:31Z",
+    "lastChecked": "2026-12-14T20:57:07Z",
+    "lastSuccess": "2026-12-14T20:57:08Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -292,8 +292,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:08:31Z",
-    "lastSuccess": "2026-12-13T19:08:31Z",
+    "lastChecked": "2026-12-14T20:57:09Z",
+    "lastSuccess": "2026-12-14T20:57:09Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -633,8 +633,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-13T19:08:32Z",
-    "lastSuccess": "2026-12-13T19:08:32Z",
+    "lastChecked": "2026-12-14T20:57:09Z",
+    "lastSuccess": "2026-12-14T20:57:09Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1195,8 +1195,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-13T19:09:23Z",
-    "lastSuccess": "2026-12-13T19:09:23Z",
+    "lastChecked": "2026-12-14T20:58:04Z",
+    "lastSuccess": "2026-12-14T20:58:04Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1327,10 +1327,10 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:09:24Z",
-    "lastSuccess": "2026-12-12T19:43:52Z",
-    "error": "no .admx/.adml files found in the download (extracted: download, download/www.bing.com, x)",
-    "consecutiveFailures": 1
+    "lastChecked": "2026-12-14T20:58:05Z",
+    "lastSuccess": "2026-12-14T20:58:06Z",
+    "error": null,
+    "consecutiveFailures": 0
    },
    "latest": {
     "version": "26.08",
@@ -1395,8 +1395,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:10:10Z",
-    "lastSuccess": "2026-12-13T19:10:10Z",
+    "lastChecked": "2026-12-14T20:58:06Z",
+    "lastSuccess": "2026-12-14T20:58:06Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1480,8 +1480,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:10:10Z",
-    "lastSuccess": "2026-12-13T19:10:22Z",
+    "lastChecked": "2026-12-14T20:58:06Z",
+    "lastSuccess": "2026-12-14T20:58:15Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1724,8 +1724,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-13T19:10:22Z",
-    "lastSuccess": "2026-12-13T19:10:22Z",
+    "lastChecked": "2026-12-14T20:58:15Z",
+    "lastSuccess": "2026-12-14T20:58:16Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1794,8 +1794,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:10:23Z",
-    "lastSuccess": "2026-12-13T19:10:23Z",
+    "lastChecked": "2026-12-14T20:58:17Z",
+    "lastSuccess": "2026-12-14T20:58:17Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1862,8 +1862,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-13T19:10:23Z",
-    "lastSuccess": "2026-12-13T19:10:33Z",
+    "lastChecked": "2026-12-14T20:58:17Z",
+    "lastSuccess": "2026-12-14T20:58:27Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40025,8 +40025,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-13T19:10:33Z",
-    "lastSuccess": "2026-12-13T19:10:34Z",
+    "lastChecked": "2026-12-14T20:58:27Z",
+    "lastSuccess": "2026-12-14T20:58:28Z",
     "error": null,
     "consecutiveFailures": 0
    },
