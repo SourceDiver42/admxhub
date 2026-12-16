@@ -2,14 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-14T20:58:29Z</updated>
+  <updated>2026-12-16T00:26:52Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:chrome:159.0.8154.108</id>
+    <title>Google Chrome 159.0.8154.108</title>
+    <updated>2026-12-16T00:25:32Z</updated>
+    <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
+    <summary>Google Chrome 159.0.8154.108: 745 policies (+0 / -0 / ~0 since 159.0.8154.59)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:edge:161.0.4451.0</id>
     <title>Microsoft Edge 161.0.4451.0</title>
     <updated>2026-12-10T19:45:28Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ac69edb-0046-43a1-b491-f8f7859b2e3e/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.13)</summary>
+    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.21)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:winget:1.30.320</id>
@@ -262,13 +269,6 @@
     <updated>2026-10-25T13:30:57Z</updated>
     <link href="https://github.com/mozilla/policy-templates/releases/download/v8.4/policy_templates_v8.4.zip"/>
     <summary>Mozilla Firefox 8.4: 424 policies (+9 / -0 / ~1 since 8.3)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:chrome:156.0.8078.48</id>
-    <title>Google Chrome 156.0.8078.48</title>
-    <updated>2026-10-25T13:30:55Z</updated>
-    <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
-    <summary>Google Chrome 156.0.8078.48: 742 policies</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.98.60</id>

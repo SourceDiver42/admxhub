@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-14T20:58:29Z",
+ "generated": "2026-12-16T00:26:51Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:57:07Z",
-    "lastSuccess": "2026-12-14T20:57:07Z",
+    "lastChecked": "2026-12-16T00:25:30Z",
+    "lastSuccess": "2026-12-16T00:25:31Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-14T20:57:07Z",
-    "lastSuccess": "2026-12-14T20:57:08Z",
+    "lastChecked": "2026-12-16T00:25:31Z",
+    "lastSuccess": "2026-12-16T00:25:31Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -292,18 +292,18 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:57:09Z",
-    "lastSuccess": "2026-12-14T20:57:09Z",
+    "lastChecked": "2026-12-16T00:25:32Z",
+    "lastSuccess": "2026-12-16T00:25:32Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "159.0.8154.59",
-    "date": "2026-12-09",
-    "discovered": "2026-12-09T17:57:27Z",
+    "version": "159.0.8154.108",
+    "date": "2026-12-15",
+    "discovered": "2026-12-16T00:25:32Z",
     "url": "https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip",
-    "sha256": "f81860b6fe184af7a0bc6dca737687726b346effc4fee61663ef8d8dabc465ac",
-    "size": 123568080,
+    "sha256": "2c106bfee12bd86af7c6a8df7279be878960a766a838a6518eeac54e9e42865e",
+    "size": 123568182,
     "languages": [
      "de-DE",
      "en-US",
@@ -329,8 +329,8 @@
       "name": "chrome.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "291041ebb5ffd272ed9744c0622c0be78dedd63d108a183dff9c639f0a8ce504",
-      "size": 931788
+      "sha256": "0f4a857f0a937997fef6f7834a7502e989ab4eff26c5ab10d5791c174b66052f",
+      "size": 931790
      },
      {
       "name": "google.admx",
@@ -343,8 +343,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "f212ce5ad36c9c1046b3bd6e94b0e20df2f7c8b0d1ad746e5bfd7862511b54aa",
-      "size": 1436372
+      "sha256": "431ee97bca8f81bf4fdec1e468f330f008c67afa7fe7a3796b599223ddf27ac4",
+      "size": 1436374
      },
      {
       "name": "google.adml",
@@ -357,8 +357,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "ad6b94f15ca892dffa4405f6c25389083a6bc7ba8ea4461ac015304fb78934b5",
-      "size": 1226698
+      "sha256": "62499eabc03575b040e588ce0e25d4d82b36ebe2d7a3a19ea6af216349537a5e",
+      "size": 1226700
      },
      {
       "name": "google.adml",
@@ -371,8 +371,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "b3947d9c42dfa5d19d60b1dbf07995337502df813743a89c3eb806b8a74d0088",
-      "size": 1411546
+      "sha256": "a4e69d95f12e37d666d1e439d2ad07f9d5c9a50cfc86264bb6983b7d4eb6b460",
+      "size": 1411548
      },
      {
       "name": "google.adml",
@@ -385,8 +385,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "e150924c2dc18bb9bc17fb15511e97f35f304d71a8c905d963ab130c1c835f5f",
-      "size": 1409634
+      "sha256": "bfd1bc41ec5f2708a93232292c8363bb89547585609af17142ea9eae63a70391",
+      "size": 1409636
      },
      {
       "name": "google.adml",
@@ -399,8 +399,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "664430dc45b63f1c705f81b670065931cafbc1647cecc0e7f6097eb349f10f20",
-      "size": 1440538
+      "sha256": "1bae52c9acc7b15545715d4dd9d186cf932a95ee9a18e09f2b164fd329193695",
+      "size": 1440540
      },
      {
       "name": "google.adml",
@@ -413,8 +413,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "073d37ea7853e0f319b3cc5cacf71201b91ed4dcc7fc24aba7e73ec7d16cf93a",
-      "size": 1330632
+      "sha256": "87c0a3d3d163c040e9c6f7523b2172752ff1bbebf7f68739f7f1c729c3c73398",
+      "size": 1330634
      },
      {
       "name": "google.adml",
@@ -427,8 +427,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "eab9bceccabfbfe8eef48bcb8e95188f0a2ff93da8591798d82965964b662c9c",
-      "size": 1424212
+      "sha256": "96c8a93ec2020cd955a786826a17249394770c16b9df322f35e292213efb230a",
+      "size": 1424214
      },
      {
       "name": "google.adml",
@@ -441,8 +441,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "ea79a5477b9e1853be1457d539890366b2d949431842ee81f2745464b98e2cb6",
-      "size": 908646
+      "sha256": "bc93745d2a95ec8726c8853fb58c05195505b2d63aecd28b47e375ec129437f4",
+      "size": 908648
      },
      {
       "name": "google.adml",
@@ -455,8 +455,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "9741b9a63552e36643bde11ef0b5a212dfa7008f66e29c7cac41232869218f57",
-      "size": 889536
+      "sha256": "aa51637b0b0aab63e9984ee2794f912ae61996cbef9678da8d31a6ad0e712c29",
+      "size": 889538
      },
      {
       "name": "google.adml",
@@ -469,8 +469,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "f9d4937b5ae6e49e852f5ab143acac738a2f46d135699e5b3e0363ec15a15fa9",
-      "size": 1367266
+      "sha256": "ade0b3caffa748804155bf7778eb09b0d6dcc89fdf129f728dd6cc2e421a66ee",
+      "size": 1367268
      },
      {
       "name": "google.adml",
@@ -483,8 +483,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "e12ec6bf3858cc10bef800994ee7cf3c0f9b2e9b2ed379eae46aea601d2e89d1",
-      "size": 1357878
+      "sha256": "0585d1997c5f7c575e23142291b7050ad856972ee4934cc12c3b66746d93d75c",
+      "size": 1357880
      },
      {
       "name": "google.adml",
@@ -497,8 +497,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "787a9e3c7d3c4cc635c0b52880f4390316ff47329eebb64c5f80b0d3740d642d",
-      "size": 1328958
+      "sha256": "34f9a88bce8e2c90614e97426c7cad99e14cdc72e533920521c4a67fc3ff0db2",
+      "size": 1328960
      },
      {
       "name": "google.adml",
@@ -511,8 +511,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "869e07c4b4073e495dd9109ffa8802695c97a4bbb8337359a17eab443a84f122",
-      "size": 1199218
+      "sha256": "b1854940c95a7bd2647f255c7e8676645aff71e571d6d4a0ecb7ba9936139683",
+      "size": 1199220
      },
      {
       "name": "google.adml",
@@ -525,8 +525,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "ae12e060b15dc8b2618e92350981db1259305ab45b5f8e9efc2bb50978e8c68c",
-      "size": 1366474
+      "sha256": "3a6022f5031bd2f05c85a49cb55e5e4613a8654270743a155834ce3b4bd53959",
+      "size": 1366476
      },
      {
       "name": "google.adml",
@@ -539,8 +539,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "7f884acd5c2641c3c6ca5f18e7aa55fe8399e7abb12e07dd400a2af00079149e",
-      "size": 1344352
+      "sha256": "b69d68c0b5cbc35ef29a7ea99256dad11d690fdfe14f15f23e9c81fe67337acf",
+      "size": 1344354
      },
      {
       "name": "google.adml",
@@ -553,8 +553,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "c627a2525ed032203335a372f236d2653891f0279d260bc6c79bd256049431e6",
-      "size": 1354034
+      "sha256": "2784dc42f8df47ce3ebe595d522faa15779167f0203f33830ded8253812e5666",
+      "size": 1354036
      },
      {
       "name": "google.adml",
@@ -567,8 +567,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "1df637487434916ad714833841663a0eaae73e27a8b5055a947e072220007019",
-      "size": 764662
+      "sha256": "01d8b62fdc8fc135db7fd24471d38554477f649338a8dd574f80537a5b93ff67",
+      "size": 764664
      },
      {
       "name": "google.adml",
@@ -581,8 +581,8 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "fb7a353d21687fd268da53a66c8ac49fa04f74fa1bbc66829e331fdc6acfff9a",
-      "size": 764672
+      "sha256": "8b519c3aaee1a61157ce94052c9170269ad5e849f5ea48fe5039b83f3ffeeead",
+      "size": 764674
      },
      {
       "name": "google.adml",
@@ -604,20 +604,18 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "158.0.8127.108",
-     "added": 1,
+     "previous": "159.0.8154.59",
+     "added": 0,
      "removed": 0,
      "changed": 0,
      "details": {
-      "added": [
-       "Google.Policies.Chrome:GeminiChromeFileUploadSettings"
-      ],
+      "added": [],
       "removed": [],
       "changed": []
      }
     }
    },
-   "versionCount": 10
+   "versionCount": 11
   },
   {
    "id": "edge",
@@ -633,8 +631,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-14T20:57:09Z",
-    "lastSuccess": "2026-12-14T20:57:09Z",
+    "lastChecked": "2026-12-16T00:25:32Z",
+    "lastSuccess": "2026-12-16T00:25:32Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1168,7 +1166,7 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "160.0.4443.13",
+     "previous": "160.0.4443.21",
      "added": 0,
      "removed": 0,
      "changed": 0,
@@ -1195,8 +1193,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-14T20:58:04Z",
-    "lastSuccess": "2026-12-14T20:58:04Z",
+    "lastChecked": "2026-12-16T00:26:27Z",
+    "lastSuccess": "2026-12-16T00:26:28Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1327,8 +1325,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:58:05Z",
-    "lastSuccess": "2026-12-14T20:58:06Z",
+    "lastChecked": "2026-12-16T00:26:28Z",
+    "lastSuccess": "2026-12-16T00:26:30Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1395,8 +1393,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:58:06Z",
-    "lastSuccess": "2026-12-14T20:58:06Z",
+    "lastChecked": "2026-12-16T00:26:30Z",
+    "lastSuccess": "2026-12-16T00:26:30Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1480,8 +1478,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:58:06Z",
-    "lastSuccess": "2026-12-14T20:58:15Z",
+    "lastChecked": "2026-12-16T00:26:30Z",
+    "lastSuccess": "2026-12-16T00:26:38Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1724,8 +1722,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-14T20:58:15Z",
-    "lastSuccess": "2026-12-14T20:58:16Z",
+    "lastChecked": "2026-12-16T00:26:38Z",
+    "lastSuccess": "2026-12-16T00:26:38Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1794,8 +1792,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:58:17Z",
-    "lastSuccess": "2026-12-14T20:58:17Z",
+    "lastChecked": "2026-12-16T00:26:39Z",
+    "lastSuccess": "2026-12-16T00:26:40Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1862,8 +1860,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-14T20:58:17Z",
-    "lastSuccess": "2026-12-14T20:58:27Z",
+    "lastChecked": "2026-12-16T00:26:40Z",
+    "lastSuccess": "2026-12-16T00:26:50Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40025,8 +40023,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-14T20:58:27Z",
-    "lastSuccess": "2026-12-14T20:58:28Z",
+    "lastChecked": "2026-12-16T00:26:50Z",
+    "lastSuccess": "2026-12-16T00:26:51Z",
     "error": null,
     "consecutiveFailures": 0
    },
