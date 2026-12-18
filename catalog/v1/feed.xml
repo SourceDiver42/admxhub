@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-17T11:00:22Z</updated>
+  <updated>2026-12-18T10:36:56Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:chrome:159.0.8154.113</id>
+    <title>Google Chrome 159.0.8154.113</title>
+    <updated>2026-12-18T10:35:59Z</updated>
+    <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
+    <summary>Google Chrome 159.0.8154.113: 745 policies (+0 / -0 / ~0 since 159.0.8154.108)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:edge:161.0.4465.0</id>
     <title>Microsoft Edge 161.0.4465.0</title>
@@ -121,7 +128,7 @@
     <title>Microsoft Edge 160.0.4408.0</title>
     <updated>2026-11-20T12:57:02Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/031828f8-dfa6-4227-9625-0b00fa255066/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.55)</summary>
+    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.70)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.100.58</id>
@@ -220,13 +227,6 @@
     <updated>2026-10-28T10:37:29Z</updated>
     <link href="https://github.com/microsoft/PowerToys/releases/download/v0.102.3001/GroupPolicyObjectFiles-0.102.3001.0.zip"/>
     <summary>PowerToys 0.102.3001: 83 policies (+0 / -0 / ~0 since 0.102.2933.0)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:chrome:156.0.8078.74</id>
-    <title>Google Chrome 156.0.8078.74</title>
-    <updated>2026-10-28T10:37:16Z</updated>
-    <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
-    <summary>Google Chrome 156.0.8078.74: 742 policies (+0 / -0 / ~0 since 156.0.8078.48)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:winget:1.29.380</id>

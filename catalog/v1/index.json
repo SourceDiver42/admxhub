@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-17T11:00:22Z",
+ "generated": "2026-12-18T10:36:56Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T10:59:19Z",
-    "lastSuccess": "2026-12-17T10:59:19Z",
+    "lastChecked": "2026-12-18T10:35:57Z",
+    "lastSuccess": "2026-12-18T10:35:57Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-17T10:59:19Z",
-    "lastSuccess": "2026-12-17T10:59:20Z",
+    "lastChecked": "2026-12-18T10:35:57Z",
+    "lastSuccess": "2026-12-18T10:35:58Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -290,17 +290,17 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T10:59:20Z",
-    "lastSuccess": "2026-12-17T10:59:20Z",
+    "lastChecked": "2026-12-18T10:35:58Z",
+    "lastSuccess": "2026-12-18T10:35:59Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "159.0.8154.108",
-    "date": "2026-12-15",
-    "discovered": "2026-12-16T00:25:32Z",
+    "version": "159.0.8154.113",
+    "date": "2026-12-17",
+    "discovered": "2026-12-18T10:35:59Z",
     "url": "https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip",
-    "sha256": "2c106bfee12bd86af7c6a8df7279be878960a766a838a6518eeac54e9e42865e",
+    "sha256": "b2cbd8b5e057663fe11207549b35233b9a0a60f4020068cc4d9100a35d11ace5",
     "size": 123568182,
     "languages": [
      "de-DE",
@@ -327,7 +327,7 @@
       "name": "chrome.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "0f4a857f0a937997fef6f7834a7502e989ab4eff26c5ab10d5791c174b66052f",
+      "sha256": "2860f09fb380759bc1b45e1e239411ad618fadda8e532d36ef54a387be158c50",
       "size": 931790
      },
      {
@@ -341,7 +341,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "431ee97bca8f81bf4fdec1e468f330f008c67afa7fe7a3796b599223ddf27ac4",
+      "sha256": "5394b4f3f5d18dbc945f046eba694ca0357369568a6c79becb2da50e866d9976",
       "size": 1436374
      },
      {
@@ -355,7 +355,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "62499eabc03575b040e588ce0e25d4d82b36ebe2d7a3a19ea6af216349537a5e",
+      "sha256": "f5a252410612a55aec52e69db0283033588737009d3a157c430fcfe4aa3f8eab",
       "size": 1226700
      },
      {
@@ -369,7 +369,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "a4e69d95f12e37d666d1e439d2ad07f9d5c9a50cfc86264bb6983b7d4eb6b460",
+      "sha256": "f37f61d37e4d51e426f46c16bf1893b7e63f5d7ab86b0fca03235eb700a72d54",
       "size": 1411548
      },
      {
@@ -383,7 +383,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "bfd1bc41ec5f2708a93232292c8363bb89547585609af17142ea9eae63a70391",
+      "sha256": "09deb1975a63d51b1bf425fb7b929fe9386133a6a94ec53fff2bbbb3d792d2c0",
       "size": 1409636
      },
      {
@@ -397,7 +397,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "1bae52c9acc7b15545715d4dd9d186cf932a95ee9a18e09f2b164fd329193695",
+      "sha256": "cd1c4a724a4b03d07420073c7a98da825820897293b9d37446754a978f209ddd",
       "size": 1440540
      },
      {
@@ -411,7 +411,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "87c0a3d3d163c040e9c6f7523b2172752ff1bbebf7f68739f7f1c729c3c73398",
+      "sha256": "c0dfbcae86456941a2773c511c92e7f5ca5a51ae25d16255b71095ed73ffbb87",
       "size": 1330634
      },
      {
@@ -425,7 +425,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "96c8a93ec2020cd955a786826a17249394770c16b9df322f35e292213efb230a",
+      "sha256": "131116223449b9bd27674051338290741787bede3c5e1721541133ce4434b779",
       "size": 1424214
      },
      {
@@ -439,7 +439,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "bc93745d2a95ec8726c8853fb58c05195505b2d63aecd28b47e375ec129437f4",
+      "sha256": "a58889b9e1f629c8f7661fe332431d7403c0b598bc38c150f7f0b702dd863e4e",
       "size": 908648
      },
      {
@@ -453,7 +453,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "aa51637b0b0aab63e9984ee2794f912ae61996cbef9678da8d31a6ad0e712c29",
+      "sha256": "5850ed4de4cce5413606f530682a40eac2dcabba918d8fefa41688c0efb8478a",
       "size": 889538
      },
      {
@@ -467,7 +467,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "ade0b3caffa748804155bf7778eb09b0d6dcc89fdf129f728dd6cc2e421a66ee",
+      "sha256": "297537f8f726c5688bf663ae1d005ad6d7881cbfe2a30f104bd81305faba8003",
       "size": 1367268
      },
      {
@@ -481,7 +481,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "0585d1997c5f7c575e23142291b7050ad856972ee4934cc12c3b66746d93d75c",
+      "sha256": "dbafaf25900a413ffeb554ea1b2027feba989d86d183fce4cacdb66ca171c7bd",
       "size": 1357880
      },
      {
@@ -495,7 +495,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "34f9a88bce8e2c90614e97426c7cad99e14cdc72e533920521c4a67fc3ff0db2",
+      "sha256": "67b8b2602242713442982ab9a590f16cbb15b9e3de44227ec7a6cea073022338",
       "size": 1328960
      },
      {
@@ -509,7 +509,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "b1854940c95a7bd2647f255c7e8676645aff71e571d6d4a0ecb7ba9936139683",
+      "sha256": "df80e7ba77434b62e8cc21558438e5bfe7f4ae381c85b46abaa9d68da87f7589",
       "size": 1199220
      },
      {
@@ -523,7 +523,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "3a6022f5031bd2f05c85a49cb55e5e4613a8654270743a155834ce3b4bd53959",
+      "sha256": "81eca9684bae38d6a4cb852f95ee9dd765069d3dae047eecce60b185fd204632",
       "size": 1366476
      },
      {
@@ -537,7 +537,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "b69d68c0b5cbc35ef29a7ea99256dad11d690fdfe14f15f23e9c81fe67337acf",
+      "sha256": "c48caaeff7cf8929b9baac9f093d948bc6276bfb09ac69f78e3cd97d362f7dfb",
       "size": 1344354
      },
      {
@@ -551,7 +551,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "2784dc42f8df47ce3ebe595d522faa15779167f0203f33830ded8253812e5666",
+      "sha256": "6ab1c0f25bb51cf0c1b9f9f25e8cbefa51764490d2dd36506583ae4f5ae571cf",
       "size": 1354036
      },
      {
@@ -565,7 +565,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "01d8b62fdc8fc135db7fd24471d38554477f649338a8dd574f80537a5b93ff67",
+      "sha256": "373d7eae3a06cfcb176a20c224b7044a608618b24b595164b3c55d4ac34166f2",
       "size": 764664
      },
      {
@@ -579,7 +579,7 @@
       "name": "chrome.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "8b519c3aaee1a61157ce94052c9170269ad5e849f5ea48fe5039b83f3ffeeead",
+      "sha256": "2948ef749288d349c1acf9e574df29b96ff5de9f86dcdca2173980c60ea31c74",
       "size": 764674
      },
      {
@@ -602,7 +602,7 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "159.0.8154.59",
+     "previous": "159.0.8154.108",
      "added": 0,
      "removed": 0,
      "changed": 0,
@@ -613,7 +613,7 @@
      }
     }
    },
-   "versionCount": 11
+   "versionCount": 12
   },
   {
    "id": "edge",
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-17T10:59:20Z",
-    "lastSuccess": "2026-12-17T10:59:21Z",
+    "lastChecked": "2026-12-18T10:36:00Z",
+    "lastSuccess": "2026-12-18T10:36:00Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1193,8 +1193,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-17T10:59:58Z",
-    "lastSuccess": "2026-12-17T10:59:58Z",
+    "lastChecked": "2026-12-18T10:36:33Z",
+    "lastSuccess": "2026-12-18T10:36:33Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1325,8 +1325,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T10:59:59Z",
-    "lastSuccess": "2026-12-17T10:59:59Z",
+    "lastChecked": "2026-12-18T10:36:34Z",
+    "lastSuccess": "2026-12-18T10:36:34Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1393,8 +1393,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T10:59:59Z",
-    "lastSuccess": "2026-12-17T11:00:00Z",
+    "lastChecked": "2026-12-18T10:36:34Z",
+    "lastSuccess": "2026-12-18T10:36:34Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1478,8 +1478,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T11:00:00Z",
-    "lastSuccess": "2026-12-17T11:00:09Z",
+    "lastChecked": "2026-12-18T10:36:34Z",
+    "lastSuccess": "2026-12-18T10:36:45Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1722,8 +1722,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-17T11:00:09Z",
-    "lastSuccess": "2026-12-17T11:00:09Z",
+    "lastChecked": "2026-12-18T10:36:45Z",
+    "lastSuccess": "2026-12-18T10:36:45Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1792,8 +1792,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T11:00:10Z",
-    "lastSuccess": "2026-12-17T11:00:10Z",
+    "lastChecked": "2026-12-18T10:36:46Z",
+    "lastSuccess": "2026-12-18T10:36:46Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1860,8 +1860,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-17T11:00:10Z",
-    "lastSuccess": "2026-12-17T11:00:21Z",
+    "lastChecked": "2026-12-18T10:36:46Z",
+    "lastSuccess": "2026-12-18T10:36:55Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40023,8 +40023,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-17T11:00:21Z",
-    "lastSuccess": "2026-12-17T11:00:21Z",
+    "lastChecked": "2026-12-18T10:36:55Z",
+    "lastSuccess": "2026-12-18T10:36:56Z",
     "error": null,
     "consecutiveFailures": 0
    },
