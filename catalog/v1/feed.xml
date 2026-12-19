@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-18T10:36:56Z</updated>
+  <updated>2026-12-19T10:06:09Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:brave:1.101.67</id>
+    <title>Brave Browser 1.101.67</title>
+    <updated>2026-12-19T10:04:50Z</updated>
+    <link href="https://github.com/brave/brave-browser/releases/download/v1.101.67/policy_templates.zip"/>
+    <summary>Brave Browser 1.101.67: 775 policies (+0 / -0 / ~0 since 1.101.66)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:chrome:159.0.8154.113</id>
     <title>Google Chrome 159.0.8154.113</title>
@@ -37,7 +44,7 @@
     <title>Microsoft Edge 161.0.4451.0</title>
     <updated>2026-12-10T19:45:28Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ac69edb-0046-43a1-b491-f8f7859b2e3e/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.21)</summary>
+    <summary>Microsoft Edge 161.0.4451.0: 927 policies (+0 / -0 / ~0 since 160.0.4443.27)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:winget:1.30.320</id>
@@ -128,7 +135,7 @@
     <title>Microsoft Edge 160.0.4408.0</title>
     <updated>2026-11-20T12:57:02Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/031828f8-dfa6-4227-9625-0b00fa255066/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.70)</summary>
+    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.72)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.100.58</id>
@@ -213,13 +220,6 @@
     <updated>2026-10-30T10:53:29Z</updated>
     <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
     <summary>Google Chrome 156.0.8078.80: 742 policies (+0 / -0 / ~0 since 156.0.8078.74)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:brave:1.98.62</id>
-    <title>Brave Browser 1.98.62</title>
-    <updated>2026-10-29T10:55:56Z</updated>
-    <link href="https://github.com/brave/brave-browser/releases/download/v1.98.62/policy_templates.zip"/>
-    <summary>Brave Browser 1.98.62: 772 policies (+0 / -0 / ~0 since 1.98.60)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:powertoys:0.102.3001</id>
