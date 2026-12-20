@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-19T10:06:09Z</updated>
+  <updated>2026-12-20T10:12:14Z</updated>
   <generator>admxhub 0.1.0</generator>
   <entry>
     <id>urn:admxhub:brave:1.101.67</id>
