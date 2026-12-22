@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-21T11:54:16Z",
+ "generated": "2026-12-22T11:41:24Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:52:31Z",
-    "lastSuccess": "2026-12-21T11:52:32Z",
+    "lastChecked": "2026-12-22T11:40:09Z",
+    "lastSuccess": "2026-12-22T11:40:09Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-21T11:52:32Z",
-    "lastSuccess": "2026-12-21T11:52:32Z",
+    "lastChecked": "2026-12-22T11:40:09Z",
+    "lastSuccess": "2026-12-22T11:40:10Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -290,8 +290,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:52:33Z",
-    "lastSuccess": "2026-12-21T11:52:33Z",
+    "lastChecked": "2026-12-22T11:40:10Z",
+    "lastSuccess": "2026-12-22T11:40:10Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-21T11:52:33Z",
-    "lastSuccess": "2026-12-21T11:52:33Z",
+    "lastChecked": "2026-12-22T11:40:10Z",
+    "lastSuccess": "2026-12-22T11:40:10Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1193,8 +1193,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-21T11:53:54Z",
-    "lastSuccess": "2026-12-21T11:53:55Z",
+    "lastChecked": "2026-12-22T11:40:59Z",
+    "lastSuccess": "2026-12-22T11:40:59Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1325,8 +1325,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:53:55Z",
-    "lastSuccess": "2026-12-21T11:53:56Z",
+    "lastChecked": "2026-12-22T11:41:00Z",
+    "lastSuccess": "2026-12-22T11:41:01Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1393,8 +1393,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:53:56Z",
-    "lastSuccess": "2026-12-21T11:53:56Z",
+    "lastChecked": "2026-12-22T11:41:01Z",
+    "lastSuccess": "2026-12-22T11:41:01Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1478,8 +1478,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:53:56Z",
-    "lastSuccess": "2026-12-21T11:54:05Z",
+    "lastChecked": "2026-12-22T11:41:01Z",
+    "lastSuccess": "2026-12-22T11:41:12Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1722,18 +1722,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-21T11:54:05Z",
-    "lastSuccess": "2026-12-21T11:54:05Z",
+    "lastChecked": "2026-12-22T11:41:12Z",
+    "lastSuccess": "2026-12-22T11:41:12Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "0.102.3290",
-    "date": "2026-12-01",
-    "discovered": "2026-12-01T22:42:20Z",
-    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip",
-    "sha256": "bf2d1ade7c219e477181b72c24498bb0f4f4f0958cbc7cc3018fefec8d258670",
-    "size": 9137,
+    "version": "0.103.3551",
+    "date": "2026-12-22",
+    "discovered": "2026-12-22T11:41:12Z",
+    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/GroupPolicyObjectFiles-0.103.3551.0.zip",
+    "sha256": "0cc0ae6d04a53e7dc670cd85a523d540ebf9ed37345e2d58e3e036e3fd903bef",
+    "size": 9005,
     "languages": [
      "en-US"
     ],
@@ -1742,19 +1742,19 @@
       "name": "PowerToys.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "73f4f5b65b61adf37b8db0b7bbb371ad54b02ca75e5ee92467bee4be443deab4",
-      "size": 49910
+      "sha256": "c4cadaf1c04a1c2166748345b27e3008718c21133937e29de3dfdd48e7bb3019",
+      "size": 49062
      },
      {
       "name": "PowerToys.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "f245dd53329a3537ac87fe899f03323c3559233c9b3417884e9a840fa7219835",
-      "size": 29866
+      "sha256": "f83249dd54da23d9e0cf6cadbe5915ec3beefd10367161a577bb34e09f1f7aa9",
+      "size": 29552
      }
     ],
     "admxCount": 1,
-    "policyCount": 83,
+    "policyCount": 82,
     "namespaces": [
      "Microsoft.Policies.PowerToys"
     ],
@@ -1763,18 +1763,20 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "0.102.3101",
+     "previous": "0.102.3290",
      "added": 0,
-     "removed": 0,
+     "removed": 1,
      "changed": 0,
      "details": {
       "added": [],
-      "removed": [],
+      "removed": [
+       "Microsoft.Policies.PowerToys:ConfigureEnabledUtilityVideoConferenceMute"
+      ],
       "changed": []
      }
     }
    },
-   "versionCount": 18
+   "versionCount": 19
   },
   {
    "id": "reader",
@@ -1792,8 +1794,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:54:06Z",
-    "lastSuccess": "2026-12-21T11:54:06Z",
+    "lastChecked": "2026-12-22T11:41:13Z",
+    "lastSuccess": "2026-12-22T11:41:13Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1860,8 +1862,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-21T11:54:06Z",
-    "lastSuccess": "2026-12-21T11:54:14Z",
+    "lastChecked": "2026-12-22T11:41:13Z",
+    "lastSuccess": "2026-12-22T11:41:22Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40023,8 +40025,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-21T11:54:14Z",
-    "lastSuccess": "2026-12-21T11:54:15Z",
+    "lastChecked": "2026-12-22T11:41:22Z",
+    "lastSuccess": "2026-12-22T11:41:23Z",
     "error": null,
     "consecutiveFailures": 0
    },

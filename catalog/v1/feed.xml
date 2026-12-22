@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-21T11:54:16Z</updated>
+  <updated>2026-12-22T11:41:24Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:powertoys:0.103.3551</id>
+    <title>PowerToys 0.103.3551</title>
+    <updated>2026-12-22T11:41:12Z</updated>
+    <link href="https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/GroupPolicyObjectFiles-0.103.3551.0.zip"/>
+    <summary>PowerToys 0.103.3551: 82 policies (+0 / -1 / ~0 since 0.102.3290)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:brave:1.101.67</id>
     <title>Brave Browser 1.101.67</title>
@@ -135,7 +142,7 @@
     <title>Microsoft Edge 160.0.4408.0</title>
     <updated>2026-11-20T12:57:02Z</updated>
     <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/031828f8-dfa6-4227-9625-0b00fa255066/MicrosoftEdgePolicyTemplates.cab"/>
-    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.72)</summary>
+    <summary>Microsoft Edge 160.0.4408.0: 924 policies (+0 / -0 / ~0 since 159.0.4402.78)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:brave:1.100.58</id>
