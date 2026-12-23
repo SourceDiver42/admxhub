@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-22T11:41:24Z</updated>
+  <updated>2026-12-23T11:32:44Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:brave:1.101.68</id>
+    <title>Brave Browser 1.101.68</title>
+    <updated>2026-12-23T11:31:27Z</updated>
+    <link href="https://github.com/brave/brave-browser/releases/download/v1.101.68/policy_templates.zip"/>
+    <summary>Brave Browser 1.101.68: 775 policies (+0 / -0 / ~0 since 1.101.67)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:powertoys:0.103.3551</id>
     <title>PowerToys 0.103.3551</title>
@@ -213,13 +220,6 @@
     <updated>2026-11-04T12:11:51Z</updated>
     <link href="https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip"/>
     <summary>Google Chrome 157.0.8103.39: 744 policies (+2 / -0 / ~0 since 156.0.8078.80)</summary>
-  </entry>
-  <entry>
-    <id>urn:admxhub:brave:1.98.63</id>
-    <title>Brave Browser 1.98.63</title>
-    <updated>2026-10-31T10:25:05Z</updated>
-    <link href="https://github.com/brave/brave-browser/releases/download/v1.98.63/policy_templates.zip"/>
-    <summary>Brave Browser 1.98.63: 772 policies (+0 / -0 / ~0 since 1.98.62)</summary>
   </entry>
   <entry>
     <id>urn:admxhub:chrome:156.0.8078.80</id>

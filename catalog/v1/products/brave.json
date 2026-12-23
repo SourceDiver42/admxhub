@@ -12,12 +12,196 @@
  "mirror": false,
  "history": true,
  "status": {
-  "lastChecked": "2026-12-22T11:40:09Z",
-  "lastSuccess": "2026-12-22T11:40:10Z",
+  "lastChecked": "2026-12-23T11:31:26Z",
+  "lastSuccess": "2026-12-23T11:31:27Z",
   "error": null,
   "consecutiveFailures": 0
  },
  "versions": [
+  {
+   "version": "1.101.68",
+   "date": "2026-12-22",
+   "discovered": "2026-12-23T11:31:27Z",
+   "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/policy_templates.zip",
+   "sha256": "470b8953fbe2a3659a504236552a72ba1651acb3d5b4a3b1d2b0043a6b257612",
+   "size": 6517346,
+   "fingerprint": "470b8953fbe2a3659a504236552a72ba1651acb3d5b4a3b1d2b0043a6b257612",
+   "languages": [
+    "de-DE",
+    "en-US",
+    "es-419",
+    "es-ES",
+    "fr-FR",
+    "id-ID",
+    "it-IT",
+    "ja-JP",
+    "ko-KR",
+    "nl-NL",
+    "pt-BR",
+    "ru-RU",
+    "th-TH",
+    "tr-TR",
+    "uk-UA",
+    "vi-VN",
+    "zh-CN",
+    "zh-TW"
+   ],
+   "files": [
+    {
+     "name": "brave.admx",
+     "kind": "admx",
+     "lang": null,
+     "sha256": "7946e0b21d93adc10d52fdcb3fcf716bfbd108f0304cf94cd086ec480ce6cc2b",
+     "size": 975196
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "de-DE",
+     "sha256": "80b19af5f4c0d01a7deff38e2c1fafdc67c5f05dda92ece13a1b620053420993",
+     "size": 1469542
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "en-US",
+     "sha256": "6bff1d03213dec883c75f86e5b3aec1f4e156e2fbc4ab9b2cb8dbb8070d90e40",
+     "size": 1260472
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "es-419",
+     "sha256": "d8c32e9293228755931c7716fafb27c4481de49aa6ec1d9d6b27b114a348f182",
+     "size": 1444718
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "es-ES",
+     "sha256": "a2aa10fd7d94129614e926eabbd4e64f2e00019713799b5b9b92e594a692f634",
+     "size": 1442756
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "fr-FR",
+     "sha256": "3635a12b1bdf52f6cdeedf534122119fde2783b8f928becdfd5eebfd3747fa56",
+     "size": 1473820
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "id-ID",
+     "sha256": "30aac748673dd9efc78d9cafc067bb87360d66d4911c9bc0498e55feb377defa",
+     "size": 1364048
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "it-IT",
+     "sha256": "3b8a4a3e76d018a04bb6624354e185e9779549f509998107a1395c59c2fb3ea6",
+     "size": 1457316
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "ja-JP",
+     "sha256": "ae47bc1e8e61961c718630a089a1f2ad5cce63a07056a8e77d8c98bc010d7e0a",
+     "size": 943490
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "ko-KR",
+     "sha256": "e5e529712183190c8e53517a0792f481e0caefd48df8cf788f3cae365c86d212",
+     "size": 924504
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "nl-NL",
+     "sha256": "cc51d5e631e5af8792a6a3df43f45f1c86b65ac5219478a4af2920d08c2fee37",
+     "size": 1400526
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "pt-BR",
+     "sha256": "b7044a6d28db77539be25ab218a3226902fa4d7d33ee7c685819e7be70d92709",
+     "size": 1391214
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "ru-RU",
+     "sha256": "100a0c431f57b05095967508c8e9148fe9f2f72d9ac285257460d3c6e987a619",
+     "size": 1361914
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "th-TH",
+     "sha256": "78b3e6acc79cb0a352f9224a88a384d31bc264bd7ab77e3e1cae5fd2ae4c4986",
+     "size": 1233146
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "tr-TR",
+     "sha256": "8deca5be5967a32082e433e94099daa5aabc6aaaa8afd6fc27bef0b57dad7988",
+     "size": 1399850
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "uk-UA",
+     "sha256": "2750539437675b26f4f6acaa02d2a1ba7e115acedc80f650f80652b7d803090e",
+     "size": 1377748
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "vi-VN",
+     "sha256": "b6ddc68e8ac87d12af56011ead96f2127ec770fddc25375c5efda51086d7a454",
+     "size": 1387454
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "zh-CN",
+     "sha256": "8e160b0ba96c394eaf4c9be65d6fbf68eee008c885a404aa3b26fe46841a343c",
+     "size": 800046
+    },
+    {
+     "name": "brave.adml",
+     "kind": "adml",
+     "lang": "zh-TW",
+     "sha256": "99a391f08eefdaacac2b274b66539e6c1e2d780673e30e0db66f76db931c6ef4",
+     "size": 800056
+    }
+   ],
+   "admxCount": 1,
+   "policyCount": 775,
+   "namespaces": [
+    "BraveSoftware.Policies.Brave"
+   ],
+   "namespaceFiles": {
+    "BraveSoftware.Policies.Brave": "brave.admx"
+   },
+   "parseErrors": [],
+   "diff": {
+    "previous": "1.101.67",
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "details": {
+     "added": [],
+     "removed": [],
+     "changed": []
+    }
+   }
+  },
   {
    "version": "1.101.67",
    "date": "2026-12-18",
@@ -9103,191 +9287,6 @@
      "kind": "adml",
      "lang": "zh-TW",
      "sha256": "fa718d57612b09c24fef204cd663cbb9ff22942ed53f02921e5f1811d9023a89",
-     "size": 759990
-    }
-   ],
-   "admxCount": 1,
-   "policyCount": 751,
-   "namespaces": [
-    "BraveSoftware.Policies.Brave"
-   ],
-   "namespaceFiles": {
-    "BraveSoftware.Policies.Brave": "brave.admx"
-   },
-   "parseErrors": [],
-   "backfilled": true,
-   "diff": {
-    "previous": "1.89.141",
-    "added": 0,
-    "removed": 0,
-    "changed": 0,
-    "details": {
-     "added": [],
-     "removed": [],
-     "changed": []
-    }
-   }
-  },
-  {
-   "version": "1.89.141",
-   "date": "2026-04-21",
-   "discovered": "2026-04-21T00:00:00Z",
-   "url": "https://github.com/brave/brave-browser/releases/download/v1.89.141/policy_templates.zip",
-   "sha256": "b512edb8e418fe752b14fe633110539226c5dc63ce923ea49c066e812d0d6b1c",
-   "size": 6162692,
-   "fingerprint": "https://github.com/brave/brave-browser/releases/download/v1.89.141/policy_templates.zip|2026-04-21|",
-   "languages": [
-    "de-DE",
-    "en-US",
-    "es-419",
-    "es-ES",
-    "fr-FR",
-    "id-ID",
-    "it-IT",
-    "ja-JP",
-    "ko-KR",
-    "nl-NL",
-    "pt-BR",
-    "ru-RU",
-    "th-TH",
-    "tr-TR",
-    "uk-UA",
-    "vi-VN",
-    "zh-CN",
-    "zh-TW"
-   ],
-   "files": [
-    {
-     "name": "brave.admx",
-     "kind": "admx",
-     "lang": null,
-     "sha256": "c45f978418379f0df42c7084bbd97a76f6811a9f9d1c9ac20397a603df2228cd",
-     "size": 941232
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "de-DE",
-     "sha256": "096658066af53f763b2505dab3d4bd9e42003d2072669c4144e3fca29943d270",
-     "size": 1381068
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "en-US",
-     "sha256": "49eab5d580c9149a2b3e239371745a08bbdfdefa616435620c237c63c760fa6f",
-     "size": 1187582
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "es-419",
-     "sha256": "3ad4d99be61d16f44625972ef640e6e2cc08d6b49df6a99994a805f732a60bbd",
-     "size": 1358284
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "es-ES",
-     "sha256": "07a0c77e7f3d338dbb923e888d5ec699f842ae57feb62ba9b8071cd976454ea0",
-     "size": 1358830
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "fr-FR",
-     "sha256": "9ea84149ad69512a7f1505ac0da283f6c4345f5e56bdbc87bc5965bbab3f74a8",
-     "size": 1384798
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "id-ID",
-     "sha256": "c234ea6491ae39480439353231c3a14a2b93244ba8841ad452bdfd863dd95852",
-     "size": 1281778
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "it-IT",
-     "sha256": "490f79369cc40b15cc66bd3de29c540e3eefa53fce5000517d9a722bdeea114b",
-     "size": 1370722
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "ja-JP",
-     "sha256": "fa3968142a46b42fa96957cc35f46329b3853d2124c1c21054375d5292cf8c21",
-     "size": 892820
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "ko-KR",
-     "sha256": "c9c872f7c31408daa2692e1f1f00f5771a0e2512f048491eee169adaf8492786",
-     "size": 874576
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "nl-NL",
-     "sha256": "752c7e8fc7119b96d9ef267eb9b5726855c4ba0c66667d63081c034cdc416405",
-     "size": 1315938
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "pt-BR",
-     "sha256": "7c2084849f8a6c70445fdb59f0569cc6d29a97e482336021a92783207b0e3ec0",
-     "size": 1309044
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "ru-RU",
-     "sha256": "6f3ede0a3ffb2a535f8fa20596c99a6f2b45f5c18d53ddfbac028af891a106c2",
-     "size": 1280982
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "th-TH",
-     "sha256": "f0cb497d7b1b6597428ddd7c5d22d8985ab0486669b74b2622e88f5f80c09e0a",
-     "size": 1162040
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "tr-TR",
-     "sha256": "16d4225cb17dbcceb117b3527e46dfb6a927f9ec61e0a1937b396c2ad6fbfe9e",
-     "size": 1317144
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "uk-UA",
-     "sha256": "57461500e2ad0fe047c7e2a2c7bc72bdd0316855fb63ff4d11db4826eea493e0",
-     "size": 1292380
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "vi-VN",
-     "sha256": "33bcfbc611b0eb351cc016df55211eb5b7c9684a97618f27e7e188088617d630",
-     "size": 1303524
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "zh-CN",
-     "sha256": "cbccc257a7235c18348246de32b0e4d28fcb36a203ab8c78d744e6abdde9399a",
-     "size": 760136
-    },
-    {
-     "name": "brave.adml",
-     "kind": "adml",
-     "lang": "zh-TW",
-     "sha256": "fc4aa447d0c9f988b7d37d192ad6c875f3ccab95f3822352d7a333c1221abfd6",
      "size": 759990
     }
    ],

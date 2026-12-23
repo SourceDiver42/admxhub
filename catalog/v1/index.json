@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-22T11:41:24Z",
+ "generated": "2026-12-23T11:32:44Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:40:09Z",
-    "lastSuccess": "2026-12-22T11:40:09Z",
+    "lastChecked": "2026-12-23T11:31:26Z",
+    "lastSuccess": "2026-12-23T11:31:26Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,18 +86,18 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-22T11:40:09Z",
-    "lastSuccess": "2026-12-22T11:40:10Z",
+    "lastChecked": "2026-12-23T11:31:26Z",
+    "lastSuccess": "2026-12-23T11:31:27Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "1.101.67",
-    "date": "2026-12-18",
-    "discovered": "2026-12-19T10:04:50Z",
-    "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/policy_templates.zip",
-    "sha256": "568de6b8df178396f00804228bdce7cb1d9e31cf9ea44e972630d8bc64310218",
-    "size": 6517345,
+    "version": "1.101.68",
+    "date": "2026-12-22",
+    "discovered": "2026-12-23T11:31:27Z",
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/policy_templates.zip",
+    "sha256": "470b8953fbe2a3659a504236552a72ba1651acb3d5b4a3b1d2b0043a6b257612",
+    "size": 6517346,
     "languages": [
      "de-DE",
      "en-US",
@@ -123,133 +123,133 @@
       "name": "brave.admx",
       "kind": "admx",
       "lang": null,
-      "sha256": "035d17c7ab6182983b3040ca9dfedf17c2ff8aec97c67a7c4b8fef8df1ebdbf6",
+      "sha256": "7946e0b21d93adc10d52fdcb3fcf716bfbd108f0304cf94cd086ec480ce6cc2b",
       "size": 975196
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "de-DE",
-      "sha256": "110ebf6a4c81f1c81b0e20bf01a1302b388fe68aa83cacd3c9a0f38fd18c6d6e",
+      "sha256": "80b19af5f4c0d01a7deff38e2c1fafdc67c5f05dda92ece13a1b620053420993",
       "size": 1469542
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "en-US",
-      "sha256": "3d1b60b5d2cdc6a7f4ab7e6ce11a5f950f83470034cded1a2db801a949f9b7c8",
+      "sha256": "6bff1d03213dec883c75f86e5b3aec1f4e156e2fbc4ab9b2cb8dbb8070d90e40",
       "size": 1260472
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-419",
-      "sha256": "9e6114beca1f11f1bf519953d1a16da774ad9369c6ed557a6d5ca29432d610e7",
+      "sha256": "d8c32e9293228755931c7716fafb27c4481de49aa6ec1d9d6b27b114a348f182",
       "size": 1444718
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "es-ES",
-      "sha256": "c987686df1d1d4f4a3977153ef9825384068215d137deedb0f8e1e0f3fcb2915",
+      "sha256": "a2aa10fd7d94129614e926eabbd4e64f2e00019713799b5b9b92e594a692f634",
       "size": 1442756
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "fr-FR",
-      "sha256": "09c3a28bc9b2f11b7cbebd0e39b7cfb4b67992987a5a8f7f194516c6b980c313",
+      "sha256": "3635a12b1bdf52f6cdeedf534122119fde2783b8f928becdfd5eebfd3747fa56",
       "size": 1473820
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "id-ID",
-      "sha256": "40298899353fb4b95cae36a2de18b47c346a87bf7ae3358498a36e20371eb491",
+      "sha256": "30aac748673dd9efc78d9cafc067bb87360d66d4911c9bc0498e55feb377defa",
       "size": 1364048
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "it-IT",
-      "sha256": "64bbe6f11cd507b3567c1b5bb9f1682b0de8b9510c92d78794f60ec0c0ccdb4e",
+      "sha256": "3b8a4a3e76d018a04bb6624354e185e9779549f509998107a1395c59c2fb3ea6",
       "size": 1457316
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ja-JP",
-      "sha256": "d3f36fb9d38a5d66d26db9896992fdd550ddd5e6d3b624208bbc93979ad4646e",
+      "sha256": "ae47bc1e8e61961c718630a089a1f2ad5cce63a07056a8e77d8c98bc010d7e0a",
       "size": 943490
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ko-KR",
-      "sha256": "6ec190250778d87305ac4d0b28a2fe6a0356eb807af4f436489ef47600e6f5bf",
+      "sha256": "e5e529712183190c8e53517a0792f481e0caefd48df8cf788f3cae365c86d212",
       "size": 924504
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "nl-NL",
-      "sha256": "89f7c2b07556e712f346feeb336a23a2ae326a6153a53c0363f9092e03ab360d",
+      "sha256": "cc51d5e631e5af8792a6a3df43f45f1c86b65ac5219478a4af2920d08c2fee37",
       "size": 1400526
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "pt-BR",
-      "sha256": "8e02be68f0527cbf3301e08caa55dfd5137dd17be5b3212cccf46697d061873e",
+      "sha256": "b7044a6d28db77539be25ab218a3226902fa4d7d33ee7c685819e7be70d92709",
       "size": 1391214
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "ru-RU",
-      "sha256": "25020fd40aa5f3ed7d23625c1eaf7f9c736b7bb6e737345c507ac97a32571b03",
+      "sha256": "100a0c431f57b05095967508c8e9148fe9f2f72d9ac285257460d3c6e987a619",
       "size": 1361914
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "th-TH",
-      "sha256": "ec9a8f1f3a3baf148fba0d550667580c832c5d3c89bdda650849d7e2a0be95d4",
+      "sha256": "78b3e6acc79cb0a352f9224a88a384d31bc264bd7ab77e3e1cae5fd2ae4c4986",
       "size": 1233146
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "tr-TR",
-      "sha256": "37fa0de9a0f22018ee34c807722c328c0da1989b7592a04bb447c75ac2deaad3",
+      "sha256": "8deca5be5967a32082e433e94099daa5aabc6aaaa8afd6fc27bef0b57dad7988",
       "size": 1399850
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "uk-UA",
-      "sha256": "42e99e46db9b8f44e31fa47735ea8fafce2a9436ca9f55ed6076dd04fcc912f6",
+      "sha256": "2750539437675b26f4f6acaa02d2a1ba7e115acedc80f650f80652b7d803090e",
       "size": 1377748
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "vi-VN",
-      "sha256": "f7244633461c463aee2b5c26020792b37a8c7dd71b1d6226374b157693822550",
+      "sha256": "b6ddc68e8ac87d12af56011ead96f2127ec770fddc25375c5efda51086d7a454",
       "size": 1387454
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-CN",
-      "sha256": "d44e3edf500fa63bbf463387a1dfb323d8fee945fc26c16011a28eb20f4caea5",
+      "sha256": "8e160b0ba96c394eaf4c9be65d6fbf68eee008c885a404aa3b26fe46841a343c",
       "size": 800046
      },
      {
       "name": "brave.adml",
       "kind": "adml",
       "lang": "zh-TW",
-      "sha256": "17e3e3abeb30c08e76a3348680611800e97c3442873774f43ae11c1cf3a60e44",
+      "sha256": "99a391f08eefdaacac2b274b66539e6c1e2d780673e30e0db66f76db931c6ef4",
       "size": 800056
      }
     ],
@@ -263,7 +263,7 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "1.101.66",
+     "previous": "1.101.67",
      "added": 0,
      "removed": 0,
      "changed": 0,
@@ -290,8 +290,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:40:10Z",
-    "lastSuccess": "2026-12-22T11:40:10Z",
+    "lastChecked": "2026-12-23T11:31:28Z",
+    "lastSuccess": "2026-12-23T11:31:28Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-22T11:40:10Z",
-    "lastSuccess": "2026-12-22T11:40:10Z",
+    "lastChecked": "2026-12-23T11:31:28Z",
+    "lastSuccess": "2026-12-23T11:31:29Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1193,8 +1193,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-22T11:40:59Z",
-    "lastSuccess": "2026-12-22T11:40:59Z",
+    "lastChecked": "2026-12-23T11:32:20Z",
+    "lastSuccess": "2026-12-23T11:32:20Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1325,8 +1325,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:41:00Z",
-    "lastSuccess": "2026-12-22T11:41:01Z",
+    "lastChecked": "2026-12-23T11:32:21Z",
+    "lastSuccess": "2026-12-23T11:32:22Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1393,8 +1393,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:41:01Z",
-    "lastSuccess": "2026-12-22T11:41:01Z",
+    "lastChecked": "2026-12-23T11:32:22Z",
+    "lastSuccess": "2026-12-23T11:32:22Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1478,8 +1478,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:41:01Z",
-    "lastSuccess": "2026-12-22T11:41:12Z",
+    "lastChecked": "2026-12-23T11:32:22Z",
+    "lastSuccess": "2026-12-23T11:32:32Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1722,8 +1722,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-22T11:41:12Z",
-    "lastSuccess": "2026-12-22T11:41:12Z",
+    "lastChecked": "2026-12-23T11:32:32Z",
+    "lastSuccess": "2026-12-23T11:32:32Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1794,8 +1794,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:41:13Z",
-    "lastSuccess": "2026-12-22T11:41:13Z",
+    "lastChecked": "2026-12-23T11:32:33Z",
+    "lastSuccess": "2026-12-23T11:32:33Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1862,8 +1862,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-22T11:41:13Z",
-    "lastSuccess": "2026-12-22T11:41:22Z",
+    "lastChecked": "2026-12-23T11:32:33Z",
+    "lastSuccess": "2026-12-23T11:32:43Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40025,8 +40025,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-22T11:41:22Z",
-    "lastSuccess": "2026-12-22T11:41:23Z",
+    "lastChecked": "2026-12-23T11:32:43Z",
+    "lastSuccess": "2026-12-23T11:32:43Z",
     "error": null,
     "consecutiveFailures": 0
    },
