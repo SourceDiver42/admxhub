@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-28T13:13:50Z</updated>
+  <updated>2026-12-29T12:39:46Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:powertoys:0.103.3622</id>
+    <title>PowerToys 0.103.3622</title>
+    <updated>2026-12-29T12:39:35Z</updated>
+    <link href="https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/GroupPolicyObjectFiles-0.103.3622.0.zip"/>
+    <summary>PowerToys 0.103.3622: 82 policies (+0 / -0 / ~0 since 0.103.3551)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:brave:1.101.68</id>
     <title>Brave Browser 1.101.68</title>

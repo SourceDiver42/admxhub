@@ -1,6 +1,6 @@
 {
  "schema": "admxhub/catalog/v1",
- "generated": "2026-12-28T13:13:50Z",
+ "generated": "2026-12-29T12:39:46Z",
  "generator": "admxhub 0.1.0",
  "products": [
   {
@@ -18,8 +18,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:12:38Z",
-    "lastSuccess": "2026-12-28T13:12:39Z",
+    "lastChecked": "2026-12-29T12:37:54Z",
+    "lastSuccess": "2026-12-29T12:37:54Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -86,8 +86,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-28T13:12:39Z",
-    "lastSuccess": "2026-12-28T13:12:39Z",
+    "lastChecked": "2026-12-29T12:37:54Z",
+    "lastSuccess": "2026-12-29T12:37:55Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -290,8 +290,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:12:40Z",
-    "lastSuccess": "2026-12-28T13:12:40Z",
+    "lastChecked": "2026-12-29T12:37:55Z",
+    "lastSuccess": "2026-12-29T12:37:55Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -629,8 +629,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-28T13:12:40Z",
-    "lastSuccess": "2026-12-28T13:12:41Z",
+    "lastChecked": "2026-12-29T12:37:55Z",
+    "lastSuccess": "2026-12-29T12:37:55Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1193,8 +1193,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-28T13:13:29Z",
-    "lastSuccess": "2026-12-28T13:13:29Z",
+    "lastChecked": "2026-12-29T12:39:24Z",
+    "lastSuccess": "2026-12-29T12:39:24Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1325,8 +1325,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:13:30Z",
-    "lastSuccess": "2026-12-28T13:13:30Z",
+    "lastChecked": "2026-12-29T12:39:25Z",
+    "lastSuccess": "2026-12-29T12:39:26Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1393,8 +1393,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:13:30Z",
-    "lastSuccess": "2026-12-28T13:13:31Z",
+    "lastChecked": "2026-12-29T12:39:26Z",
+    "lastSuccess": "2026-12-29T12:39:26Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1478,8 +1478,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:13:31Z",
-    "lastSuccess": "2026-12-28T13:13:40Z",
+    "lastChecked": "2026-12-29T12:39:26Z",
+    "lastSuccess": "2026-12-29T12:39:34Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1722,17 +1722,17 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-28T13:13:40Z",
-    "lastSuccess": "2026-12-28T13:13:40Z",
+    "lastChecked": "2026-12-29T12:39:34Z",
+    "lastSuccess": "2026-12-29T12:39:35Z",
     "error": null,
     "consecutiveFailures": 0
    },
    "latest": {
-    "version": "0.103.3551",
-    "date": "2026-12-22",
-    "discovered": "2026-12-22T11:41:12Z",
-    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/GroupPolicyObjectFiles-0.103.3551.0.zip",
-    "sha256": "0cc0ae6d04a53e7dc670cd85a523d540ebf9ed37345e2d58e3e036e3fd903bef",
+    "version": "0.103.3622",
+    "date": "2026-12-29",
+    "discovered": "2026-12-29T12:39:35Z",
+    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/GroupPolicyObjectFiles-0.103.3622.0.zip",
+    "sha256": "b6fcb2551febe0ea6f407c9e3f1d6eb8f611725f832f960a8fe4416a124a2075",
     "size": 9005,
     "languages": [
      "en-US"
@@ -1763,20 +1763,18 @@
     },
     "parseErrors": [],
     "diff": {
-     "previous": "0.102.3290",
+     "previous": "0.103.3551",
      "added": 0,
-     "removed": 1,
+     "removed": 0,
      "changed": 0,
      "details": {
       "added": [],
-      "removed": [
-       "Microsoft.Policies.PowerToys:ConfigureEnabledUtilityVideoConferenceMute"
-      ],
+      "removed": [],
       "changed": []
      }
     }
    },
-   "versionCount": 19
+   "versionCount": 20
   },
   {
    "id": "reader",
@@ -1794,8 +1792,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:13:41Z",
-    "lastSuccess": "2026-12-28T13:13:41Z",
+    "lastChecked": "2026-12-29T12:39:36Z",
+    "lastSuccess": "2026-12-29T12:39:36Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -1862,8 +1860,8 @@
    "mirror": false,
    "history": false,
    "status": {
-    "lastChecked": "2026-12-28T13:13:41Z",
-    "lastSuccess": "2026-12-28T13:13:49Z",
+    "lastChecked": "2026-12-29T12:39:36Z",
+    "lastSuccess": "2026-12-29T12:39:45Z",
     "error": null,
     "consecutiveFailures": 0
    },
@@ -40025,8 +40023,8 @@
    "mirror": false,
    "history": true,
    "status": {
-    "lastChecked": "2026-12-28T13:13:49Z",
-    "lastSuccess": "2026-12-28T13:13:49Z",
+    "lastChecked": "2026-12-29T12:39:45Z",
+    "lastSuccess": "2026-12-29T12:39:45Z",
     "error": null,
     "consecutiveFailures": 0
    },
