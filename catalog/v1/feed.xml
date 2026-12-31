@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:admxhub:feed</id>
   <title>ADMX Hub: new Group Policy templates</title>
-  <updated>2026-12-30T11:57:12Z</updated>
+  <updated>2026-12-31T12:24:19Z</updated>
   <generator>admxhub 0.1.0</generator>
+  <entry>
+    <id>urn:admxhub:edge:161.0.4469.28</id>
+    <title>Microsoft Edge 161.0.4469.28</title>
+    <updated>2026-12-31T12:22:59Z</updated>
+    <link href="https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c58f59ff-9d49-4a20-864a-8bb69fc3074d/MicrosoftEdgePolicyTemplates.cab"/>
+    <summary>Microsoft Edge 161.0.4469.28: 927 policies (+1 / -0 / ~0 since 161.0.4465.0)</summary>
+  </entry>
   <entry>
     <id>urn:admxhub:powertoys:0.103.3622</id>
     <title>PowerToys 0.103.3622</title>
